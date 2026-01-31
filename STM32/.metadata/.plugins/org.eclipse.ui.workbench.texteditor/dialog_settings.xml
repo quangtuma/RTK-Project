@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="selection" value="TEST_TX"/>
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<list key="findhistory">
+			<item value="TEST_TX"/>
+			<item value="TEST_RX"/>
+			<item value="rx_test"/>
+			<item value="tx_test"/>
+			<item value="nrf24_transmit"/>
+			<item value="nrf24_data_available"/>
+			<item value="NRF_INIT"/>
+			<item value="HAL_SPI_TransmitReceive"/>
+			<item value="nrf24_r_status"/>
+			<item value="NOP_CMD"/>
+			<item value="addr_base"/>
+			<item value="define"/>
+			<item value="Send_Large_Data"/>
+			<item value="Split_N_Send_Large_Data"/>
+			<item value="split"/>
+		</list>
+		<list key="replacehistory">
+			<item value="MAX_SIZE"/>
+			<item value="GGA_SET_COMMAND"/>
+			<item value="GGA_START_CODE"/>
+			<item value="GGA_SET_COMMNAD"/>
+			<item value="RTCM_PACKET"/>
+			<item value="Check_Connected"/>
+			<item value="nrf_gga_data"/>
+			<item value="countCplt"/>
+			<item value="nrf_rtcm_data"/>
+			<item value="Send_Large_Data"/>
+			<item value="Get_End_RTCM_Index"/>
+			<item value=""/>
+			<item value="Get_End_Index"/>
+			<item value="NRF_SIZE"/>
+			<item value="Check_End_Index"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="822"/>
+		<item key="DIALOG_Y_ORIGIN" value="208"/>
+		<item key="DIALOG_WIDTH" value="322"/>
+		<item key="DIALOG_HEIGHT" value="391"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+</section>

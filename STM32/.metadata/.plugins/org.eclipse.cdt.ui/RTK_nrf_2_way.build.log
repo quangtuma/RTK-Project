@@ -1,0 +1,10 @@
+11:31:33 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+
+11:31:34 Build Finished. 0 errors, 0 warnings. (took 360ms)
+

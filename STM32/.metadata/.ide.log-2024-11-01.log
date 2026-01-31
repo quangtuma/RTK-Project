@@ -1,0 +1,4 @@
+2024-11-01 16:19:19,216 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2024-11-01 16:19:21,017 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 2929mS.
+2024-11-01 16:19:21,018 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-11-01 16:19:21,018 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.

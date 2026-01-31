@@ -1,0 +1,24 @@
+#pragma once
+
+#ifndef NRF_H
+#define NRF_H
+
+#include <RF24.h>
+#include <SPI.h>
+#include <nRF24L01.h>
+#include "config.h"
+
+typedef struct {
+    uint8_t data[RTCM_BUFFER_SIZE];
+    uint16_t len;
+} RtcmPacket;
+
+typedef struct {
+    uint8_t seq;
+    uint8_t total;
+    uint8_t data[RF_CHUNK_SIZE];
+} RFPacket;
+
+void NRF_Init(RF24 *radio, const byte base_addr[6], const byte rover_addr[6], SPIClass* spi);
+uint8_t NRF_Send(RtcmPacket *packet);
+#endif

@@ -1,0 +1,1104 @@
+2024-07-12 14:43:21,369 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2024-07-12 14:43:24,348 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 3903mS.
+2024-07-12 14:43:24,348 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:43:24,349 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:43:25,558 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-07-12 14:43:25,560 [INFO] ApiDb:448 - Save user favorites file C:\Users\Administrator/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2024-07-12 14:43:25,560 [INFO] ApiDb:452 - User favorites MCUs=[]
+2024-07-12 14:44:05,002 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-07-12 14:44:19,988 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:46:02,501 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:46:51,231 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:47:34,577 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:47:34,595 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-07-12 14:48:04,599 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:49:58,572 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:49:58,593 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2024-07-12 14:50:29,356 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 667330048 Bytes (1073741824)
+2024-07-12 14:50:29,415 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 687819760 Bytes (1073741824)
+2024-07-12 14:50:29,901 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 744927448 Bytes (1073741824)
+2024-07-12 14:50:30,015 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SPI
+2024-07-12 14:50:30,015 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-07-12 14:50:30,015 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-07-12 14:50:30,015 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-07-12 14:50:30,015 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-07-12 14:50:30,015 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-07-12 14:50:30,085 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp_save
+2024-07-12 14:50:30,164 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp
+2024-07-12 14:50:30,209 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\gpio.c_save
+2024-07-12 14:50:30,301 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\gpio.c
+2024-07-12 14:50:30,310 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\gpio.h_save
+2024-07-12 14:50:30,383 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\gpio.h
+2024-07-12 14:50:30,454 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\spi.c_save
+2024-07-12 14:50:30,565 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\spi.c
+2024-07-12 14:50:30,574 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\spi.h_save
+2024-07-12 14:50:30,650 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\spi.h
+2024-07-12 14:50:30,667 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c_save
+2024-07-12 14:50:30,846 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c
+2024-07-12 14:50:30,850 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h_save
+2024-07-12 14:50:30,909 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h
+2024-07-12 14:50:30,924 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c_save
+2024-07-12 14:50:30,987 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c
+2024-07-12 14:50:30,989 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp_save
+2024-07-12 14:50:31,042 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp
+2024-07-12 14:50:31,053 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-07-12 14:50:31,130 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h
+2024-07-12 14:50:31,176 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\main.h_save
+2024-07-12 14:50:31,260 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\main.h
+2024-07-12 14:50:31,270 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\main.c_save
+2024-07-12 14:50:31,355 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\main.c
+2024-07-12 14:50:31,579 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 99mS.
+2024-07-12 14:50:31,581 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-07-12 14:50:31,642 [INFO] ConfigFileManager:1503 - The Die is : DIE431
+2024-07-12 14:50:32,549 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 968mS.
+2024-07-12 14:50:32,550 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:50:32,551 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:53:29,893 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:53:29,958 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:53:34,617 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:53:34,683 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:53:38,490 [INFO] Gpio:277 - dependency for GPIO [SPI2]
+2024-07-12 14:55:40,103 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 721014968 Bytes (1073741824)
+2024-07-12 14:55:40,157 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 736743608 Bytes (1073741824)
+2024-07-12 14:55:40,489 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 690384080 Bytes (1073741824)
+2024-07-12 14:55:40,603 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SPI
+2024-07-12 14:55:40,603 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-07-12 14:55:40,603 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-07-12 14:55:40,603 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-07-12 14:55:40,603 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-07-12 14:55:40,604 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-07-12 14:55:40,664 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp_save
+2024-07-12 14:55:40,748 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp
+2024-07-12 14:55:40,801 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\gpio.c_save
+2024-07-12 14:55:40,897 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\gpio.c
+2024-07-12 14:55:40,900 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\gpio.h_save
+2024-07-12 14:55:40,981 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\gpio.h
+2024-07-12 14:55:41,028 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\spi.c_save
+2024-07-12 14:55:41,123 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\spi.c
+2024-07-12 14:55:41,126 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\spi.h_save
+2024-07-12 14:55:41,175 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\spi.h
+2024-07-12 14:55:41,187 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c_save
+2024-07-12 14:55:41,248 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c
+2024-07-12 14:55:41,256 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h_save
+2024-07-12 14:55:41,305 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h
+2024-07-12 14:55:41,320 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c_save
+2024-07-12 14:55:41,387 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c
+2024-07-12 14:55:41,389 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp_save
+2024-07-12 14:55:41,436 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp
+2024-07-12 14:55:41,448 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-07-12 14:55:41,525 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h
+2024-07-12 14:55:41,565 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\main.h_save
+2024-07-12 14:55:41,624 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\main.h
+2024-07-12 14:55:41,634 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\main.c_save
+2024-07-12 14:55:41,720 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\main.c
+2024-07-12 14:55:41,937 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 91mS.
+2024-07-12 14:55:41,938 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-07-12 14:55:41,999 [INFO] ConfigFileManager:1503 - The Die is : DIE431
+2024-07-12 14:55:42,738 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 800mS.
+2024-07-12 14:55:42,738 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:55:42,739 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:56:17,154 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 722368880 Bytes (1073741824)
+2024-07-12 14:56:17,207 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 738064464 Bytes (1073741824)
+2024-07-12 14:56:17,547 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 771618896 Bytes (1073741824)
+2024-07-12 14:56:17,660 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SPI
+2024-07-12 14:56:17,660 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-07-12 14:56:17,660 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-07-12 14:56:17,660 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-07-12 14:56:17,661 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-07-12 14:56:17,661 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-07-12 14:56:17,717 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp_save
+2024-07-12 14:56:17,786 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp
+2024-07-12 14:56:17,809 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\gpio.c_save
+2024-07-12 14:56:17,884 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\gpio.c
+2024-07-12 14:56:17,887 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\gpio.h_save
+2024-07-12 14:56:17,946 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\gpio.h
+2024-07-12 14:56:17,995 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\spi.c_save
+2024-07-12 14:56:18,070 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\spi.c
+2024-07-12 14:56:18,074 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\spi.h_save
+2024-07-12 14:56:18,118 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\spi.h
+2024-07-12 14:56:18,131 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c_save
+2024-07-12 14:56:18,198 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c
+2024-07-12 14:56:18,202 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h_save
+2024-07-12 14:56:18,247 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h
+2024-07-12 14:56:18,260 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c_save
+2024-07-12 14:56:18,321 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c
+2024-07-12 14:56:18,323 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp_save
+2024-07-12 14:56:18,365 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp
+2024-07-12 14:56:18,377 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-07-12 14:56:18,451 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h
+2024-07-12 14:56:18,490 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\main.h_save
+2024-07-12 14:56:18,548 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\main.h
+2024-07-12 14:56:18,558 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\main.c_save
+2024-07-12 14:56:18,643 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\main.c
+2024-07-12 14:56:18,864 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 95mS.
+2024-07-12 14:56:18,866 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-07-12 14:56:18,925 [INFO] ConfigFileManager:1503 - The Die is : DIE431
+2024-07-12 14:56:19,501 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 635mS.
+2024-07-12 14:56:19,501 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:56:19,502 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:59:25,334 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 14:59:25,444 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-07-12 14:59:25,445 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2024-07-12 14:59:25,445 [INFO] FinderPluginLoader:95 - Searching for filters in installed packs
+2024-07-12 14:59:25,916 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2024-07-12 14:59:25,916 [INFO] DetailPanel:341 - Set advertising image to C:/Users/Administrator/STM32Cube/Repository/\en.prom-stm32h7rs-mcu-finder.jpg
+2024-07-12 14:59:44,123 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 14:59:44,123 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 14:59:44,144 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-07-12 14:59:44,144 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-07-12 14:59:44,148 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2504) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:944) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3475) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1816) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:544) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:776) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:315) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:293) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:247) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2024-07-12 14:59:44,149 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2024-07-12 14:59:44,149 [INFO] ThirdParty:873 - entering critical section [close project]
+2024-07-12 14:59:44,149 [INFO] ThirdParty:883 - exiting critical section [close project]
+2024-07-12 14:59:44,150 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-07-12 14:59:44,153 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2024-07-12 14:59:44,155 [WARN] MainPanel:272 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2024-07-12 14:59:44,157 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 786297968 Bytes (1073741824)
+2024-07-12 14:59:44,157 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-07-12 14:59:44,157 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-07-12 14:59:44,157 [INFO] OpenFileManager:312 - Change cursor
+2024-07-12 14:59:44,175 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2024-07-12 14:59:44,177 [INFO] Mcu:2021 - Initializing MCU STM32F411C(C-E)Ux STM32F411CEUx STM32F411CEU6
+2024-07-12 14:59:44,750 [INFO] Context:663 - Trying to add GPIOservice into a context  which must be forbidden
+2024-07-12 14:59:44,909 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2024-07-12 14:59:44,909 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2024-07-12 14:59:44,909 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2024-07-12 14:59:44,909 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2024-07-12 14:59:44,909 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,912 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,914 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,915 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 14:59:44,966 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,966 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,966 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,967 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 14:59:44,975 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-07-12 14:59:45,242 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-07-12 14:59:45,247 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (RCC) : Parameter (48MHZClocksFreq_Value) has invalid value (50000000)
+2024-07-12 14:59:45,247 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (RCC) : Parameter (RTCHSEDivFreq_Value) has invalid value (12500000)
+2024-07-12 14:59:45,395 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 775775856 Bytes (1073741824)
+2024-07-12 14:59:45,410 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2024-07-12 14:59:45,410 [INFO] ThirdParty:835 - entering critical section [change project]
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.2.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.2.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-07-12 14:59:45,410 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.24.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.2.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-07-12 14:59:45,411 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.17
+2024-07-12 14:59:45,411 [INFO] ThirdParty:841 - exiting critical section [change project]
+2024-07-12 14:59:45,503 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-07-12 14:59:45,504 [INFO] PinOutPanel:1561 - setPackage(STM32F411CEUx,UFQFPN48)
+2024-07-12 14:59:45,656 [INFO] UtilMem:75 - Before build in PCC Used Memory: 817040704 Bytes (1073741824)
+2024-07-12 14:59:45,803 [INFO] UtilMem:75 - After build in PCC Used Memory: 861080896 Bytes (1073741824)
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,818 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,819 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,820 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,820 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,821 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,822 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,822 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,822 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,822 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,823 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,823 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,823 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,823 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,824 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,824 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,824 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,824 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,824 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,824 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,825 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,825 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,825 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,825 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,826 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,826 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,826 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,826 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 14:59:45,833 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2024-07-12 14:59:45,880 [INFO] CADModel:165 - CPN selected for project levelSTM32F411CEU6
+2024-07-12 14:59:45,880 [INFO] CADModel:114 - Register for checkConnection events
+2024-07-12 14:59:45,928 [INFO] OpenFileManager:343 - Restore cursor
+2024-07-12 14:59:46,098 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 774432832 Bytes (1073741824)
+2024-07-12 14:59:46,139 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 790488408 Bytes (1073741824)
+2024-07-12 14:59:46,211 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SPI
+2024-07-12 14:59:46,211 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-07-12 14:59:46,211 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-07-12 14:59:46,212 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-07-12 14:59:46,212 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-07-12 14:59:46,212 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-07-12 14:59:46,294 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\MXTmpFiles\license.tmp_save
+2024-07-12 14:59:46,340 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\MXTmpFiles\license.tmp
+2024-07-12 14:59:46,361 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\gpio.c_save
+2024-07-12 14:59:46,431 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\gpio.c
+2024-07-12 14:59:46,433 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\gpio.h_save
+2024-07-12 14:59:46,526 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\gpio.h
+2024-07-12 14:59:46,562 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\spi.c_save
+2024-07-12 14:59:46,638 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\spi.c
+2024-07-12 14:59:46,640 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\spi.h_save
+2024-07-12 14:59:46,685 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\spi.h
+2024-07-12 14:59:46,691 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_it.c_save
+2024-07-12 14:59:46,777 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_it.c
+2024-07-12 14:59:46,779 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_it.h_save
+2024-07-12 14:59:46,835 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_it.h
+2024-07-12 14:59:46,842 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_hal_msp.c_save
+2024-07-12 14:59:46,914 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_hal_msp.c
+2024-07-12 14:59:46,917 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\MXTmpFiles\system.tmp_save
+2024-07-12 14:59:46,964 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\MXTmpFiles\system.tmp
+2024-07-12 14:59:46,969 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-07-12 14:59:47,081 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_hal_conf.h
+2024-07-12 14:59:47,121 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\main.h_save
+2024-07-12 14:59:47,197 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\main.h
+2024-07-12 14:59:47,199 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\main.c_save
+2024-07-12 14:59:47,269 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\main.c
+2024-07-12 14:59:47,514 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 109mS.
+2024-07-12 14:59:47,516 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-07-12 14:59:47,583 [INFO] ConfigFileManager:1503 - The Die is : DIE431
+2024-07-12 14:59:47,591 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2024-07-12 14:59:47,618 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2024-07-12 14:59:47,622 [INFO] ApiDbMcu:508 - Load IP Config File for LIBJPEG
+2024-07-12 14:59:47,663 [INFO] ApiDbMcu:508 - Load IP Config File for MBEDTLS
+2024-07-12 14:59:47,699 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2024-07-12 14:59:47,710 [INFO] ApiDbMcu:508 - Load IP Config File for USB_HOST
+2024-07-12 14:59:48,746 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 1230mS.
+2024-07-12 14:59:48,747 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:59:48,748 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 14:59:49,328 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2024-07-12 14:59:49,533 [INFO] ApiDb:448 - Save user favorites file C:\Users\Administrator/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2024-07-12 14:59:49,533 [INFO] ApiDb:452 - User favorites MCUs=[]
+2024-07-12 14:59:49,811 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Exception in thread "AWT-EventQueue-0" java.awt.IllegalComponentStateException: Native resources unavailable
+2024-07-12 14:59:49,812 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/sun.awt.windows.WWindowPeer.getScreenImOn(Native Method)
+2024-07-12 14:59:49,813 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/sun.awt.windows.WWindowPeer.updateGC(WWindowPeer.java:566)
+2024-07-12 14:59:49,814 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318)
+2024-07-12 14:59:49,815 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773)
+2024-07-12 14:59:49,816 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+2024-07-12 14:59:49,817 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+2024-07-12 14:59:49,818 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+2024-07-12 14:59:49,819 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+2024-07-12 14:59:49,820 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+2024-07-12 14:59:49,821 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+2024-07-12 14:59:49,822 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+2024-07-12 14:59:49,823 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+2024-07-12 14:59:49,824 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+2024-07-12 14:59:49,825 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+2024-07-12 14:59:49,827 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+2024-07-12 14:59:49,828 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+2024-07-12 14:59:49,829 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+2024-07-12 14:59:49,830 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+2024-07-12 14:59:49,831 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+2024-07-12 14:59:49,832 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2024-07-12 15:00:48,503 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Exception in thread "AWT-EventQueue-0" java.awt.IllegalComponentStateException: Native resources unavailable
+2024-07-12 15:00:48,504 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/sun.awt.windows.WWindowPeer.getScreenImOn(Native Method)
+2024-07-12 15:00:48,505 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/sun.awt.windows.WWindowPeer.updateGC(WWindowPeer.java:566)
+2024-07-12 15:00:48,506 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318)
+2024-07-12 15:00:48,507 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773)
+2024-07-12 15:00:48,507 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+2024-07-12 15:00:48,508 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+2024-07-12 15:00:48,509 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+2024-07-12 15:00:48,510 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+2024-07-12 15:00:48,512 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97)
+2024-07-12 15:00:48,512 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+2024-07-12 15:00:48,513 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+2024-07-12 15:00:48,514 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:399)
+2024-07-12 15:00:48,515 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86)
+2024-07-12 15:00:48,516 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+2024-07-12 15:00:48,517 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+2024-07-12 15:00:48,518 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+2024-07-12 15:00:48,519 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+2024-07-12 15:00:48,520 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+2024-07-12 15:00:48,520 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+2024-07-12 15:00:48,521 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2024-07-12 15:06:27,018 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 15:06:27,018 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 15:06:27,449 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-07-12 15:06:27,450 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-07-12 15:06:27,454 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2504) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:944) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3475) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1816) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:544) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:776) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:315) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:293) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:247) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2024-07-12 15:06:27,455 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2024-07-12 15:06:27,455 [INFO] ThirdParty:873 - entering critical section [close project]
+2024-07-12 15:06:27,455 [INFO] ThirdParty:883 - exiting critical section [close project]
+2024-07-12 15:06:27,455 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-07-12 15:06:27,458 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2024-07-12 15:06:27,460 [WARN] MainPanel:272 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2024-07-12 15:06:27,462 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 837305752 Bytes (1073741824)
+2024-07-12 15:06:27,462 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-07-12 15:06:27,462 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-07-12 15:06:27,462 [INFO] OpenFileManager:312 - Change cursor
+2024-07-12 15:06:27,467 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2024-07-12 15:06:27,469 [INFO] Mcu:2021 - Initializing MCU STM32F411C(C-E)Ux STM32F411CEUx STM32F411CEU6
+2024-07-12 15:06:28,006 [INFO] Context:663 - Trying to add GPIOservice into a context  which must be forbidden
+2024-07-12 15:06:28,153 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2024-07-12 15:06:28,153 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2024-07-12 15:06:28,153 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2024-07-12 15:06:28,153 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2024-07-12 15:06:28,153 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2024-07-12 15:06:28,155 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,155 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,155 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,155 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,155 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,156 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,156 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,156 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,156 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,156 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,158 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,159 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,216 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:06:28,226 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-07-12 15:06:28,532 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-07-12 15:06:28,537 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (RCC) : Parameter (48MHZClocksFreq_Value) has invalid value (50000000)
+2024-07-12 15:06:28,537 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (RCC) : Parameter (RTCHSEDivFreq_Value) has invalid value (12500000)
+2024-07-12 15:06:28,682 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 785987064 Bytes (1073741824)
+2024-07-12 15:06:28,760 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2024-07-12 15:06:28,760 [INFO] ThirdParty:835 - entering critical section [change project]
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-07-12 15:06:28,760 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.2.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.2.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.24.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.2.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-07-12 15:06:28,761 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2024-07-12 15:06:28,762 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-07-12 15:06:28,762 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.17
+2024-07-12 15:06:28,762 [INFO] ThirdParty:841 - exiting critical section [change project]
+2024-07-12 15:06:28,843 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-07-12 15:06:28,843 [INFO] PinOutPanel:1561 - setPackage(STM32F411CEUx,UFQFPN48)
+2024-07-12 15:06:28,983 [INFO] UtilMem:75 - Before build in PCC Used Memory: 744536600 Bytes (1073741824)
+2024-07-12 15:06:29,096 [INFO] UtilMem:75 - After build in PCC Used Memory: 745873408 Bytes (1073741824)
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,109 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,110 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,111 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,112 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,113 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,113 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,113 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,114 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,114 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:06:29,116 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2024-07-12 15:06:29,147 [INFO] CADModel:165 - CPN selected for project levelSTM32F411CEU6
+2024-07-12 15:06:29,148 [INFO] CADModel:114 - Register for checkConnection events
+2024-07-12 15:06:29,196 [INFO] OpenFileManager:343 - Restore cursor
+2024-07-12 15:06:37,983 [INFO] Gpio:277 - dependency for GPIO [RCC, SPI2]
+2024-07-12 15:07:56,578 [INFO] Gpio:277 - dependency for GPIO [RCC, SPI2]
+2024-07-12 15:08:32,000 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 838250144 Bytes (1073741824)
+2024-07-12 15:08:32,061 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 692289840 Bytes (1073741824)
+2024-07-12 15:08:32,357 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 735281456 Bytes (1073741824)
+2024-07-12 15:08:32,438 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SPI
+2024-07-12 15:08:32,438 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-07-12 15:08:32,438 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-07-12 15:08:32,438 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-07-12 15:08:32,438 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-07-12 15:08:32,438 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-07-12 15:08:32,540 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp_save
+2024-07-12 15:08:32,604 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\license.tmp
+2024-07-12 15:08:32,632 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\gpio.c_save
+2024-07-12 15:08:32,714 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\gpio.c
+2024-07-12 15:08:32,723 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\gpio.h_save
+2024-07-12 15:08:32,777 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\gpio.h
+2024-07-12 15:08:32,820 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\spi.c_save
+2024-07-12 15:08:32,891 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\spi.c
+2024-07-12 15:08:32,894 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\spi.h_save
+2024-07-12 15:08:32,939 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\spi.h
+2024-07-12 15:08:32,953 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c_save
+2024-07-12 15:08:33,089 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_it.c
+2024-07-12 15:08:33,092 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h_save
+2024-07-12 15:08:33,142 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_it.h
+2024-07-12 15:08:33,155 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c_save
+2024-07-12 15:08:33,216 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\stm32f4xx_hal_msp.c
+2024-07-12 15:08:33,218 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp_save
+2024-07-12 15:08:33,260 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\MXTmpFiles\system.tmp
+2024-07-12 15:08:33,272 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-07-12 15:08:33,348 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\stm32f4xx_hal_conf.h
+2024-07-12 15:08:33,388 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Inc\main.h_save
+2024-07-12 15:08:33,454 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Inc\main.h
+2024-07-12 15:08:33,464 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\TX_1\Core\Src\main.c_save
+2024-07-12 15:08:33,529 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\TX_1\Core\Src\main.c
+2024-07-12 15:08:33,757 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 91mS.
+2024-07-12 15:08:33,759 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-07-12 15:08:33,825 [INFO] ConfigFileManager:1503 - The Die is : DIE431
+2024-07-12 15:08:33,833 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2024-07-12 15:08:33,860 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2024-07-12 15:08:33,865 [INFO] ApiDbMcu:508 - Load IP Config File for LIBJPEG
+2024-07-12 15:08:33,905 [INFO] ApiDbMcu:508 - Load IP Config File for MBEDTLS
+2024-07-12 15:08:33,940 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2024-07-12 15:08:33,950 [INFO] ApiDbMcu:508 - Load IP Config File for USB_HOST
+2024-07-12 15:08:34,439 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 680mS.
+2024-07-12 15:08:34,440 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 15:08:34,440 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 15:08:39,345 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 15:08:39,345 [INFO] MainUpdater:2873 - connection check result : 10
+2024-07-12 15:08:39,368 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-07-12 15:08:39,368 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-07-12 15:08:39,372 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2504) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:944) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3475) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1816) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:544) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:776) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:315) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:293) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:247) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.11.1.202404110753/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2024-07-12 15:08:39,373 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2024-07-12 15:08:39,373 [INFO] ThirdParty:873 - entering critical section [close project]
+2024-07-12 15:08:39,373 [INFO] ThirdParty:883 - exiting critical section [close project]
+2024-07-12 15:08:39,373 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-07-12 15:08:39,376 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2024-07-12 15:08:39,377 [WARN] MainPanel:272 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2024-07-12 15:08:39,378 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 765667264 Bytes (1073741824)
+2024-07-12 15:08:39,379 [INFO] MicroXplorer:468 - Change Database Path : 
+2024-07-12 15:08:39,379 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2024-07-12 15:08:39,379 [INFO] OpenFileManager:312 - Change cursor
+2024-07-12 15:08:39,385 [INFO] RulesReader:64 - Compatibility file has been processed (297 Rules)
+2024-07-12 15:08:39,386 [INFO] Mcu:2021 - Initializing MCU STM32F411C(C-E)Ux STM32F411CEUx STM32F411CEU6
+2024-07-12 15:08:39,940 [INFO] Context:663 - Trying to add GPIOservice into a context  which must be forbidden
+2024-07-12 15:08:40,092 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2024-07-12 15:08:40,092 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2024-07-12 15:08:40,092 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2024-07-12 15:08:40,092 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2024-07-12 15:08:40,092 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,094 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,098 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,149 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2024-07-12 15:08:40,157 [INFO] ThirdPartyModel:298 - Start build external matchings
+2024-07-12 15:08:40,427 [INFO] ThirdPartyModel:316 - End build external matchings
+2024-07-12 15:08:40,432 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (RCC) : Parameter (48MHZClocksFreq_Value) has invalid value (50000000)
+2024-07-12 15:08:40,432 [INFO] ImportTextPane:194 - (OptionalMessage_ERROR) IP (RCC) : Parameter (RTCHSEDivFreq_Value) has invalid value (12500000)
+2024-07-12 15:08:40,575 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 898047728 Bytes (1073741824)
+2024-07-12 15:08:40,618 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2024-07-12 15:08:40,618 [INFO] ThirdParty:835 - entering critical section [change project]
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.2.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.2.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.24.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.2.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2024-07-12 15:08:40,618 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2024-07-12 15:08:40,619 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.17
+2024-07-12 15:08:40,619 [INFO] ThirdParty:841 - exiting critical section [change project]
+2024-07-12 15:08:40,699 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2024-07-12 15:08:40,700 [INFO] PinOutPanel:1561 - setPackage(STM32F411CEUx,UFQFPN48)
+2024-07-12 15:08:40,839 [INFO] UtilMem:75 - Before build in PCC Used Memory: 779224544 Bytes (1073741824)
+2024-07-12 15:08:40,952 [INFO] UtilMem:75 - After build in PCC Used Memory: 822216160 Bytes (1073741824)
+2024-07-12 15:08:40,965 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,966 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,967 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,967 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,967 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,967 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,967 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,968 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,969 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,970 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,970 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,970 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,970 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,971 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,971 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,971 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,971 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2024-07-12 15:08:40,973 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2024-07-12 15:08:41,004 [INFO] CADModel:165 - CPN selected for project levelSTM32F411CEU6
+2024-07-12 15:08:41,004 [INFO] CADModel:114 - Register for checkConnection events
+2024-07-12 15:08:41,050 [INFO] OpenFileManager:343 - Restore cursor
+2024-07-12 15:08:51,872 [INFO] Gpio:277 - dependency for GPIO [RCC, SPI2]
+2024-07-12 15:09:00,892 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 835104960 Bytes (1073741824)
+2024-07-12 15:09:00,944 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 850765744 Bytes (1073741824)
+2024-07-12 15:09:01,243 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 885368752 Bytes (1073741824)
+2024-07-12 15:09:01,339 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SPI
+2024-07-12 15:09:01,339 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: NVIC
+2024-07-12 15:09:01,339 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: SYS
+2024-07-12 15:09:01,339 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: GPIO
+2024-07-12 15:09:01,340 [INFO] BlockDiagram:2759 - set Specific Code input for plugin: RCC
+2024-07-12 15:09:01,340 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.11.1.202404110753\\db\
+2024-07-12 15:09:01,409 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\MXTmpFiles\license.tmp_save
+2024-07-12 15:09:01,483 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\MXTmpFiles\license.tmp
+2024-07-12 15:09:01,511 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\gpio.c_save
+2024-07-12 15:09:01,576 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\gpio.c
+2024-07-12 15:09:01,579 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\gpio.h_save
+2024-07-12 15:09:01,639 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\gpio.h
+2024-07-12 15:09:01,685 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\spi.c_save
+2024-07-12 15:09:01,763 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\spi.c
+2024-07-12 15:09:01,766 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\spi.h_save
+2024-07-12 15:09:01,811 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\spi.h
+2024-07-12 15:09:01,823 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_it.c_save
+2024-07-12 15:09:01,890 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_it.c
+2024-07-12 15:09:01,899 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_it.h_save
+2024-07-12 15:09:01,942 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_it.h
+2024-07-12 15:09:01,955 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_hal_msp.c_save
+2024-07-12 15:09:02,015 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\stm32f4xx_hal_msp.c
+2024-07-12 15:09:02,017 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\MXTmpFiles\system.tmp_save
+2024-07-12 15:09:02,058 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\MXTmpFiles\system.tmp
+2024-07-12 15:09:02,071 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_hal_conf.h_save
+2024-07-12 15:09:02,145 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\stm32f4xx_hal_conf.h
+2024-07-12 15:09:02,184 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Inc\main.h_save
+2024-07-12 15:09:02,240 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Inc\main.h
+2024-07-12 15:09:02,250 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\RX_1\Core\Src\main.c_save
+2024-07-12 15:09:02,313 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\RX_1\Core\Src\main.c
+2024-07-12 15:09:02,536 [INFO] ProjectBuilder:3163 - Time for Copy HAL[1] : 90mS.
+2024-07-12 15:09:02,538 [INFO] ProjectBuilder:4736 - Project Generator version: 4.3.0-B58
+2024-07-12 15:09:02,611 [INFO] ConfigFileManager:1503 - The Die is : DIE431
+2024-07-12 15:09:02,619 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2024-07-12 15:09:02,644 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2024-07-12 15:09:02,649 [INFO] ApiDbMcu:508 - Load IP Config File for LIBJPEG
+2024-07-12 15:09:02,688 [INFO] ApiDbMcu:508 - Load IP Config File for MBEDTLS
+2024-07-12 15:09:02,722 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2024-07-12 15:09:02,731 [INFO] ApiDbMcu:508 - Load IP Config File for USB_HOST
+2024-07-12 15:09:03,241 [INFO] ProjectBuilder:5002 - Time for Generating toolchain IDE Files: 702mS.
+2024-07-12 15:09:03,241 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 15:09:03,242 [INFO] ProjectBuilder:3034 - Time for Copy CMSIS : 0mS.
+2024-07-12 17:06:28,055 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

@@ -1,0 +1,20 @@
+#pragma once
+
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#include <Arduino.h>
+#include "stm32f4xx_hal.h"
+
+#define RF_CHUNK_SIZE 28
+#define RTCM_BUFFER_SIZE 2048
+
+#define RXD2 PA3
+#define TXD2 PA2
+#define LED_BUILTIN PC13
+#define DEBUG_
+
+const byte BASE_ADDR[6] = "12345";
+const byte ROVER_ADDR[6] = "54321";
+
+#endif 

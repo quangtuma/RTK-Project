@@ -1,0 +1,67 @@
+0m
+Report OK
+NMEA=93
+Mode=4, lat=160969340, long=1080766438, h=18.03
+Report OK
+NMEA=93
+Mode=4, lat=160969340, long=1080766438, h=18.02
+Report OK
+NMEA=93
+Mode=4, lat=160969340, long=1080766438, h=18.03
+
+1m
+Report OK
+NMEA=93
+Mode=4, lat=160969299, long=1080766438, h=18.03
+Report OK
+NMEA=93
+Mode=4, lat=160969299, long=1080766438, h=18.02
+Report OK
+NMEA=93
+Mode=4, lat=160969319, long=1080766438, h=18.04
+
+3m
+Report OK
+NMEA=93
+Mode=4, lat=160969258, long=1080766276, h=18.05
+Report OK
+NMEA=93
+Mode=4, lat=160969258, long=1080766276, h=18.05
+Report OK
+NMEA=93
+Mode=4, lat=160969258, long=1080766276, h=18.04
+
+7m
+Report OK
+NMEA=93
+Mode=4, lat=160969156, long=1080765950, h=18.13
+Report OK
+NMEA=93
+Mode=4, lat=160969156, long=1080765950, h=18.13
+Report OK
+NMEA=93
+Mode=4, lat=160969156, long=1080765950, h=18.14
+
+-----------------------------------------------
+Toạ độ base để set ban đầu (16.0969647, 108.0766319, 20.00)
+
+base
+Mode=4, lat=160969624, long=1080766276, h=19.03
+
+0m
+Mode=4, lat=160969543, long=1080766276, h=18.05
+
+1m
+Mode=4, lat=160969502, long=1080766276, h=18.02
+
+3m
+Mode=4, lat=160969401, long=1080766113, h=18.05
+
+5m
+Mode=4, lat=160969299, long=1080765950, h=18.09
+
+7m
+Mode=4, lat=160969197, long=1080765787, h=18.12
+
+10m
+Mode=4, lat=160969055, long=1080765462, h=18.17

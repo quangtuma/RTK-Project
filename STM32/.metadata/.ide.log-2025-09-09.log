@@ -1,0 +1,63 @@
+2025-09-09 15:54:44,796 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-09-09 15:54:48,678 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 4869mS.
+2025-09-09 15:54:48,679 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-09 15:54:48,680 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-09 15:54:49,506 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2025-09-09 15:54:49,518 [INFO] ApiDb:448 - Save user favorites file C:\Users\Administrator/.stm32cubeide/favorites.mcus.txt: 1 item(s)
+2025-09-09 15:54:49,518 [INFO] ApiDb:452 - User favorites MCUs=[STM32F411CEU6]
+2025-09-09 15:55:21,729 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 15:56:13,500 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,596x268,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 15:56:15,282 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 15:56:20,022 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 15:56:27,336 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 15:56:37,271 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 15:58:34,243 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:01:43,641 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:01:46,335 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:01:52,109 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:01:52,136 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 16:02:13,355 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:02:13,377 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 16:02:48,045 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:02:48,069 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 16:06:16,297 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-09-09 16:06:16,322 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-09 16:07:15,714 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 791227240 Bytes (1073741824)
+2025-09-09 16:07:15,775 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 805927936 Bytes (1073741824)
+2025-09-09 16:07:16,308 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 765688056 Bytes (1073741824)
+2025-09-09 16:07:16,601 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-09 16:07:16,601 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-09 16:07:16,601 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-09 16:07:16,601 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-09 16:07:16,601 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-09 16:07:16,602 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-09 16:07:16,602 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-09 16:07:16,602 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.12.1.202409122256\\db\
+2025-09-09 16:07:16,667 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\MXTmpFiles\license.tmp_save
+2025-09-09 16:07:16,761 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\MXTmpFiles\license.tmp
+2025-09-09 16:07:16,810 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\MXTmpFiles\gpio.tmp_save
+2025-09-09 16:07:16,910 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\MXTmpFiles\gpio.tmp
+2025-09-09 16:07:17,103 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\MXTmpFiles\dma.tmp_save
+2025-09-09 16:07:17,188 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\MXTmpFiles\dma.tmp
+2025-09-09 16:07:17,198 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\MXTmpFiles\dma_GV.tmp_save
+2025-09-09 16:07:17,273 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\MXTmpFiles\dma_GV.tmp
+2025-09-09 16:07:17,291 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\Core\Src\stm32f4xx_it.c_save
+2025-09-09 16:07:17,501 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\Core\Src\stm32f4xx_it.c
+2025-09-09 16:07:17,506 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\Core\Inc\stm32f4xx_it.h_save
+2025-09-09 16:07:17,573 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\Core\Inc\stm32f4xx_it.h
+2025-09-09 16:07:17,590 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-09 16:07:17,706 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\Core\Src\stm32f4xx_hal_msp.c
+2025-09-09 16:07:17,709 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\MXTmpFiles\system.tmp_save
+2025-09-09 16:07:17,754 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\MXTmpFiles\system.tmp
+2025-09-09 16:07:17,768 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-09 16:07:17,859 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\NRF_TEST\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-09 16:07:17,905 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\Core\Inc\main.h_save
+2025-09-09 16:07:18,007 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\Core\Inc\main.h
+2025-09-09 16:07:18,020 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\NRF_TEST\Core\Src\main.c_save
+2025-09-09 16:07:18,144 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\NRF_TEST\Core\Src\main.c
+2025-09-09 16:07:18,429 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 110mS.
+2025-09-09 16:07:18,431 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-09 16:07:18,504 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-09 16:07:19,844 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 1412mS.
+2025-09-09 16:07:19,844 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-09 16:07:19,845 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.

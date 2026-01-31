@@ -1,0 +1,1020 @@
+14:10:41 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:12:27 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:13:40 **** Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+14:13:41 **** Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+14:13:41 **** Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:13:42 **** Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+14:13:42 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I"G:/WORKING/STM32/RTK_nrf/Drivers/nrf24" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "RTK_nrf.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\RTK_nrf\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RTK_nrf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: RTK_nrf.elf
+ 
+arm-none-eabi-size  RTK_nrf.elf 
+arm-none-eabi-objdump -h -S RTK_nrf.elf  > "RTK_nrf.list"
+   text	   data	    bss	    dec	    hex	filename
+  18088	     44	   1804	  19936	   4de0	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+Finished building: RTK_nrf.list
+ 
+14:13:45 **** Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+14:13:45 **** Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:13:46 **** Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+14:13:46 **** Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+14:13:46 **** Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+14:13:50 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18088	     44	   1804	  19936	   4de0	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:15:05 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I"G:/WORKING/STM32/RTK_nrf/Drivers/nrf24" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "RTK_nrf.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\RTK_nrf\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RTK_nrf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: RTK_nrf.elf
+ 
+arm-none-eabi-size  RTK_nrf.elf 
+arm-none-eabi-objdump -h -S RTK_nrf.elf  > "RTK_nrf.list"
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+Finished building: RTK_nrf.list
+ 
+14:27:56 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:29:30 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I"G:/WORKING/STM32/RTK_nrf/Drivers/nrf24" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "RTK_nrf.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\RTK_nrf\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RTK_nrf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: RTK_nrf.elf
+ 
+arm-none-eabi-size  RTK_nrf.elf 
+arm-none-eabi-objdump -h -S RTK_nrf.elf  > "RTK_nrf.list"
+   text	   data	    bss	    dec	    hex	filename
+  18088	     44	   1804	  19936	   4de0	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+Finished building: RTK_nrf.list
+ 
+14:29:43 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+14:29:44 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+14:29:44 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:29:44 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+14:29:45 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18088	     44	   1804	  19936	   4de0	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:29:45 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+14:29:45 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:29:46 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+14:29:46 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+14:29:47 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+14:29:49 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18088	     44	   1804	  19936	   4de0	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:30:35 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+14:30:35 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+14:30:36 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:30:36 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+14:30:36 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I"G:/WORKING/STM32/RTK_nrf/Drivers/nrf24" -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "RTK_nrf.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\RTK_nrf\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RTK_nrf.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: RTK_nrf.elf
+ 
+arm-none-eabi-size  RTK_nrf.elf 
+arm-none-eabi-objdump -h -S RTK_nrf.elf  > "RTK_nrf.list"
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+Finished building: RTK_nrf.list
+ 
+14:30:37 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+14:30:38 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:30:38 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+14:30:38 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+14:30:39 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+14:30:41 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:30:50 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:44:45 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+14:45:27 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+14:45:27 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+14:45:27 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:45:28 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+14:45:28 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:45:28 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+14:45:29 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:45:29 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+14:45:29 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  18036	     44	   1804	  19884	   4dac	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+14:45:31 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+14:45:32 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18036	     44	   1804	  19884	   4dac	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+14:48:06 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+14:48:06 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+14:48:06 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:48:07 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+14:48:07 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+14:48:07 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+14:48:08 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+14:48:08 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+14:48:08 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+14:48:09 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+14:48:13 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+14:53:49 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  18036	     44	   1804	  19884	   4dac	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+14:54:23 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+14:57:16 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  18036	     44	   1804	  19884	   4dac	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+14:57:48 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+15:15:02 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+16:00:31 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+16:00:32 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+16:00:33 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+16:00:34 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+16:00:34 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+16:00:35 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+16:00:36 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+16:00:36 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+16:00:37 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  18036	     44	   1804	  19884	   4dac	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:00:40 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+16:01:10 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+16:01:10 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+16:01:11 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+16:01:11 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+16:01:11 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+16:01:12 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+16:01:12 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+16:01:12 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+16:01:13 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:01:14 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+16:01:24 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21272	    124	   2164	  23560	   5c08	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+16:03:45 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21296	    124	   2172	  23592	   5c28	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:04:07 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  18108	     44	   1804	  19956	   4df4	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:04:52 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+16:04:52 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+16:04:52 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+16:04:52 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+16:04:53 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+16:04:53 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+16:04:53 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+16:04:54 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+16:04:54 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21296	    124	   2172	  23592	   5c28	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:04:55 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+16:04:57 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21296	    124	   2172	  23592	   5c28	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+16:15:50 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21296	    124	   2172	  23592	   5c28	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+16:16:57 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21304	    124	   2172	  23600	   5c30	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:17:39 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21296	    124	   2172	  23592	   5c28	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:39:44 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+16:40:25 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/NRF_TEST/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "NRF_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\NRF_TEST\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="NRF_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: NRF_TEST.elf
+ 
+arm-none-eabi-size  NRF_TEST.elf 
+arm-none-eabi-objdump -h -S NRF_TEST.elf  > "NRF_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20076	     92	   2284	  22452	   57b4	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: NRF_TEST.list
+ 
+16:45:03 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21320	    124	   2172	  23616	   5c40	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+16:45:31 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21320	    124	   2172	  23616	   5c40	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+16:49:18 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/NRF_TEST/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:146:28: warning: variable 'rett' set but not used [-Wunused-but-set-variable]
+  146 |           uint8_t ret = 0, rett = 0;
+      |                            ^~~~
+arm-none-eabi-gcc -o "NRF_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\NRF_TEST\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="NRF_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: NRF_TEST.elf
+ 
+arm-none-eabi-size  NRF_TEST.elf 
+arm-none-eabi-objdump -h -S NRF_TEST.elf  > "NRF_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: NRF_TEST.list
+ 
+16:50:51 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  16960	     20	   1924	  18904	   49d8	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+16:51:42 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/NRF_TEST/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "NRF_TEST.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\NRF_TEST\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="NRF_TEST.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: NRF_TEST.elf
+ 
+arm-none-eabi-size  NRF_TEST.elf 
+arm-none-eabi-objdump -h -S NRF_TEST.elf  > "NRF_TEST.list"
+   text	   data	    bss	    dec	    hex	filename
+  20076	     92	   2284	  22452	   57b4	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+Finished building: NRF_TEST.list
+ 
+11:31:24 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+11:31:31 **** Incremental Build of configuration Debug for project NRF_TEST ****
+make -j6 all 
+arm-none-eabi-size  NRF_TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  20076	     92	   2284	  22452	   57b4	NRF_TEST.elf
+Finished building: default.size.stdout
+ 
+11:31:31 **** Incremental Build of configuration Debug for project Only_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Only_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21616	   1052	   3220	  25888	   6520	Only_RTCM.elf
+Finished building: default.size.stdout
+ 
+11:31:32 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+11:31:33 **** Incremental Build of configuration Debug for project RTK_nrf ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21204	     92	   2164	  23460	   5ba4	RTK_nrf.elf
+Finished building: default.size.stdout
+ 
+11:31:33 **** Incremental Build of configuration Debug for project RTK_nrf_2_way ****
+make -j6 all 
+arm-none-eabi-size  RTK_nrf_2_way.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21772	   1036	   2236	  25044	   61d4	RTK_nrf_2_way.elf
+Finished building: default.size.stdout
+ 
+11:31:34 **** Incremental Build of configuration Debug for project Split_RTCM ****
+make -j6 all 
+arm-none-eabi-size  Split_RTCM.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23284	     28	   4284	  27596	   6bcc	Split_RTCM.elf
+Finished building: default.size.stdout
+ 
+11:31:34 **** Incremental Build of configuration Debug for project TEST_NRF ****
+make -j6 all 
+arm-none-eabi-size  TEST_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  18100	     20	   1804	  19924	   4dd4	TEST_NRF.elf
+Finished building: default.size.stdout
+ 
+11:31:35 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_hal_msp.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I"G:/WORKING/STM32/Test_Connect/Drivers/nrf24" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_hal_msp.d" -MT"Core/Src/stm32f4xx_hal_msp.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_hal_msp.o"
+arm-none-eabi-gcc -o "Test_Connect.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\Test_Connect\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Test_Connect.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Test_Connect.elf
+ 
+arm-none-eabi-size  Test_Connect.elf 
+arm-none-eabi-objdump -h -S Test_Connect.elf  > "Test_Connect.list"
+   text	   data	    bss	    dec	    hex	filename
+  21516	    124	   2260	  23900	   5d5c	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+Finished building: Test_Connect.list
+ 
+11:31:42 **** Incremental Build of configuration Debug for project Test_DMA ****
+make -j6 all 
+arm-none-eabi-size  Test_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22912	     28	   4284	  27224	   6a58	Test_DMA.elf
+Finished building: default.size.stdout
+ 
+11:32:30 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21516	    124	   2260	  23900	   5d5c	Test_Connect.elf
+Finished building: default.size.stdout
+ 
+12:01:56 **** Incremental Build of configuration Debug for project Test_Connect ****
+make -j6 all 
+arm-none-eabi-size  Test_Connect.elf 
+   text	   data	    bss	    dec	    hex	filename
+  21516	    124	   2260	  23900	   5d5c	Test_Connect.elf
+Finished building: default.size.stdout
+ 

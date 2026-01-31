@@ -1,0 +1,1609 @@
+2025-09-04 09:21:35,169 [INFO] WebApp:189 - Connection lost
+2025-09-04 09:21:35,429 [INFO] WebApp:186 - Connection restablished
+2025-09-04 10:01:31,136 [INFO] MainUpdater:2873 - connection check result : 10
+2025-09-04 10:01:31,136 [INFO] MainUpdater:2873 - connection check result : 10
+2025-09-04 10:01:31,156 [INFO] MicroXplorer:468 - Change Database Path : 
+2025-09-04 10:01:31,156 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.121
+2025-09-04 10:01:31,172 [ERROR] ProjectManagerView:394 - 
+java.lang.NullPointerException: Cannot invoke "javax.swing.JTextField.getText()" because the return value of "java.util.List.get(int)" is null
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab$10.caretUpdate(ProjectChoiceTab.java:2622) ~[filemanager.jar:?]
+	at javax.swing.text.JTextComponent.fireCaretUpdate(JTextComponent.java:412) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.fire(JTextComponent.java:4491) ~[?:?]
+	at javax.swing.text.JTextComponent$MutableCaretEvent.stateChanged(JTextComponent.java:4513) ~[?:?]
+	at javax.swing.text.DefaultCaret.fireStateChanged(DefaultCaret.java:842) ~[?:?]
+	at javax.swing.text.DefaultCaret.changeCaretPosition(DefaultCaret.java:1313) ~[?:?]
+	at javax.swing.text.DefaultCaret.handleSetDot(DefaultCaret.java:1212) ~[?:?]
+	at javax.swing.text.DefaultCaret.setDot(DefaultCaret.java:1193) ~[?:?]
+	at javax.swing.text.DefaultCaret$Handler.insertUpdate(DefaultCaret.java:1789) ~[?:?]
+	at javax.swing.text.AbstractDocument.fireInsertUpdate(AbstractDocument.java:226) ~[?:?]
+	at javax.swing.text.AbstractDocument.handleInsertString(AbstractDocument.java:780) ~[?:?]
+	at javax.swing.text.AbstractDocument.insertString(AbstractDocument.java:739) ~[?:?]
+	at javax.swing.text.PlainDocument.insertString(PlainDocument.java:131) ~[?:?]
+	at javax.swing.text.AbstractDocument.replace(AbstractDocument.java:698) ~[?:?]
+	at javax.swing.text.JTextComponent.setText(JTextComponent.java:1729) ~[?:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.createHeapStackFields(ProjectChoiceTab.java:972) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.buildLinkSettingsPanel(ProjectChoiceTab.java:3597) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.defineWindowsFields(ProjectChoiceTab.java:1940) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectChoiceTab.updateSettings(ProjectChoiceTab.java:550) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.gui.ProjectSettingsPanel.UpdateDialog(ProjectSettingsPanel.java:245) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.projectmanager.ProjectManagerView.propertyChange(ProjectManagerView.java:391) ~[filemanager.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:268) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.firePropertyChange(MXPropertyChangeSupport.java:54) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mxsystem.MxSystem.closeConfig(MxSystem.java:900) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.maingui.MainPanel.closeConfig(MainPanel.java:781) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.OpenFileManager.loadConfigurationFile(OpenFileManager.java:265) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:352) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userLoadConfig(MainFileManager.java:330) ~[filemanager.jar:?]
+	at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:246) ~[filemanager.jar:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor.getMxTabbedPaneInstance(CubeMxEditor.java:1198) ~[com.st.stm32cube.common.mx_6.12.1.202409122256/:?]
+	at com.st.stm32cube.common.mx.editor.CubeMxEditor$12$1.createSwingComponent(CubeMxEditor.java:1068) ~[com.st.stm32cube.common.mx_6.12.1.202409122256/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite.doComponentCreation(EmbeddedSwingComposite.java:492) ~[com.st.stm32cube.common.mx.oss_6.12.1.202409122256/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.EmbeddedSwingComposite$4.run(EmbeddedSwingComposite.java:291) ~[com.st.stm32cube.common.mx.oss_6.12.1.202409122256/:?]
+	at com.st.stm32cube.common.mx.oss.core.awtswtbridge.AwtEnvironment$2.run(AwtEnvironment.java:166) ~[com.st.stm32cube.common.mx.oss_6.12.1.202409122256/:?]
+	at java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:742) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2025-09-04 10:01:31,173 [WARN] ThirdParty:871 - waiting for thirdparty lock release [close project]
+2025-09-04 10:01:31,173 [INFO] ThirdParty:873 - entering critical section [close project]
+2025-09-04 10:01:31,173 [INFO] ThirdParty:883 - exiting critical section [close project]
+2025-09-04 10:01:31,174 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2025-09-04 10:01:31,178 [WARN] IpParametersView:151 - Warning: This peripheral hasn't parameters
+2025-09-04 10:01:31,182 [WARN] MainPanel:284 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2025-09-04 10:01:31,184 [INFO] UtilMem:75 - Begin LoadConfig() Used Memory: 898330128 Bytes (1073741824)
+2025-09-04 10:01:31,209 [INFO] MicroXplorer:468 - Change Database Path : C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:01:31,209 [INFO] MicroXplorer:498 - Change Database Version : DB.6.0.111
+2025-09-04 10:01:32,523 [INFO] OpenFileManager:332 - Change cursor
+2025-09-04 10:01:32,542 [INFO] Mcu:2032 - Initializing MCU STM32F411C(C-E)Ux STM32F411CEUx STM32F411CEU6
+2025-09-04 10:01:33,332 [INFO] Context:742 - Trying to add GPIOservice into a context  which must be forbidden
+2025-09-04 10:01:33,584 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2025-09-04 10:01:33,584 [INFO] RtosManager:555 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2025-09-04 10:01:33,584 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2025-09-04 10:01:33,584 [INFO] RtosManager:555 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2025-09-04 10:01:33,584 [WARN] ModelIntegratedComponent:184 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,586 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelIntegratedComponent:63 - No mode defined for component null
+2025-09-04 10:01:33,587 [WARN] ModelPack:524 - Component already loaded: STMicroelectronics:HAL Drivers:0.0.0:STMicroelectronics:Device:STMicro_Driver:XSPI:HAL::0.0.1:HAL_XSPI
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Audio HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:CDC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:DFU HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:Custom HID HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,684 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_DEVICE:1.0.0:STMicroelectronics:USB::USB Device:MSC HS::1.0:USB_DEVICE_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:Audio HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:CDC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MSC HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:HID HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:182 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,739 [WARN] ModelIntegratedComponent:188 - Modes not found for component STMicroelectronics:USB_HOST:1.0.0:STMicroelectronics:USB::USB Host:MTP HS::1.0:USB_HOST_1_0_RESTRICTED_HS
+2025-09-04 10:01:33,854 [INFO] ThirdPartyModel:298 - Start build external matchings
+2025-09-04 10:01:35,598 [INFO] ThirdPartyModel:316 - End build external matchings
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Instance) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Channel) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Direction) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (PeriphInc) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (MemInc) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (PeriphDataAlignment) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (MemDataAlignment) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Mode) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Priority) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (FIFOMode) has Id (USART2_RX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Instance) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Channel) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Direction) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (PeriphInc) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (MemInc) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (PeriphDataAlignment) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (MemDataAlignment) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Mode) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (Priority) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,624 [INFO] ImportTextPane:205 - (OptionalMessage_ERROR) IP (DMA) : Parameter (FIFOMode) has Id (USART2_TX) currently not set
+2025-09-04 10:01:35,771 [INFO] UtilMem:75 - End LoadConfig() Used Memory: 844624320 Bytes (1073741824)
+2025-09-04 10:01:35,795 [WARN] ThirdParty:833 - waiting for thirdparty lock release [change project]
+2025-09-04 10:01:35,795 [INFO] ThirdParty:835 - entering critical section [change project]
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USBPD 4.1
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 6.0.0
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENVWB1 1.4.0
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics LIBJPEG 8.0.0
+2025-09-04 10:01:35,795 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.1
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SMBUS 2.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 1.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.2.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC12 1.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.2.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-FLIGHT1 5.0.2
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DISPLAY 3.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 4.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.1
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :emotas I-CUBE-CANOPEN 1.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-FREERTOS 1.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 1.0.1
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.2.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLEMGR 3.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-SMARTAG2 1.2.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-DPower 1.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-MOTENV1 5.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :WES I-CUBE-Cesium 1.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.3.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TCPP 4.1.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.2.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-IPS 3.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.0
+2025-09-04 10:01:35,796 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.1.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-SNS-STBOX1 2.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.2.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics STM32_WPAN 1.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :EmbeddedOffice I-CUBE-FS-RTOS 1.0.1
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Cesanta I-CUBE-Mongoose 7.13.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :RealThread X-CUBE-RT-Thread_Nano 4.1.1
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.7.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :quantropi X-CUBE-qispace-sdk-base 1.9.3
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.1.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALS 1.0.2
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 10.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.24.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :ITTIA_DB I-CUBE-ITTIADB 8.9.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.24.1
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.2.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics ThreadX 1.0.0
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2025-09-04 10:01:35,797 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.0.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.2
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 9.1.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOF1 3.4.1
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.2.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :Infineon AIROC-Wi-Fi-Bluetooth-STM32 1.6.0
+2025-09-04 10:01:35,798 [INFO] ThirdParty:1030 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.17
+2025-09-04 10:01:35,798 [INFO] ThirdParty:841 - exiting critical section [change project]
+2025-09-04 10:01:35,911 [INFO] PinOutPanel:1561 - setPackage(No Configuration,No Configuration)
+2025-09-04 10:01:35,912 [INFO] PinOutPanel:1561 - setPackage(STM32F411CEUx,UFQFPN48)
+2025-09-04 10:01:36,034 [INFO] UtilMem:75 - Before build in PCC Used Memory: 837129952 Bytes (1073741824)
+2025-09-04 10:01:36,232 [INFO] UtilMem:75 - After build in PCC Used Memory: 879595232 Bytes (1073741824)
+2025-09-04 10:01:36,246 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,247 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,248 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,249 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,250 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,251 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,252 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,252 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,252 [INFO] IPUIPlugin:80 - create IPUIPlugin
+2025-09-04 10:01:36,272 [INFO] ApiDbMcu:508 - Load IP Config File for PDM2PCM
+2025-09-04 10:01:36,317 [INFO] CADModel:165 - CPN selected for project levelSTM32F411CEU6
+2025-09-04 10:01:36,318 [INFO] CADModel:114 - Register for checkConnection events
+2025-09-04 10:01:36,364 [INFO] OpenFileManager:363 - Restore cursor
+2025-09-04 10:02:20,805 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:02:20,854 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:02:22,165 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 909631016 Bytes (1073741824)
+2025-09-04 10:02:22,203 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 923711384 Bytes (1073741824)
+2025-09-04 10:02:22,302 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 944160664 Bytes (1073741824)
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:02:22,400 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:02:22,400 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:02:22,408 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:02:22,409 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:02:22,410 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:02:22,410 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:02:22,410 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:02:22,410 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:02:22,410 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:02:22,410 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:02:22,575 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:02:22,649 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:02:22,702 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:02:22,779 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:02:22,991 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:02:23,068 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:02:23,076 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:02:23,144 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:02:23,173 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:02:23,364 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:02:23,376 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:02:23,463 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:02:23,507 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:02:23,617 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:02:23,627 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:02:23,689 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:02:23,719 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:02:23,806 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:02:23,826 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:02:23,826 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:02:23,852 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:02:23,960 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:02:23,981 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:02:24,088 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:02:24,484 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 244mS.
+2025-09-04 10:02:24,486 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:02:24,558 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:02:24,569 [INFO] ApiDbMcu:508 - Load IP Config File for FATFS
+2025-09-04 10:02:24,582 [INFO] ApiDbMcu:508 - Load IP Config File for FREERTOS
+2025-09-04 10:02:24,593 [INFO] ApiDbMcu:508 - Load IP Config File for LIBJPEG
+2025-09-04 10:02:24,607 [INFO] ApiDbMcu:508 - Load IP Config File for MBEDTLS
+2025-09-04 10:02:24,631 [INFO] ApiDbMcu:508 - Load IP Config File for USB_DEVICE
+2025-09-04 10:02:24,643 [INFO] ApiDbMcu:508 - Load IP Config File for USB_HOST
+2025-09-04 10:02:25,619 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 1133mS.
+2025-09-04 10:02:25,620 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 1mS.
+2025-09-04 10:02:25,621 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:03:21,486 [FATAL] LogicalParser:268 - Exception caught expression :S_SECURE
+java.lang.NullPointerException: Cannot invoke "com.bestcode.mathparser.Node.getValue()" because "this.m_Node" is null
+	at com.bestcode.mathparser.MathParserImpl.evaluate(MathParserImpl.java:325) ~[STM32CubeMX.jar:?]
+	at com.bestcode.mathparser.MathParserImpl.getValue(MathParserImpl.java:255) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.util.LogicalParser.checkCondition(LogicalParser.java:266) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.util.RulesEngine.getRule(RulesEngine.java:152) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.util.RulesEngine.getDiagnostic(RulesEngine.java:186) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.util.RulesEngine.getDiagnostic(RulesEngine.java:210) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.peripheralpanel.ComboPeriphMode.updateMode(PeriphMode.java:812) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.peripheralpanel.PeripheralTree.getDiagnostic(PeripheralTree.java:1232) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.peripheralpanel.PeripheralTree.getIPsColorsAndIcons(PeripheralTree.java:266) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.peripheralpanel.PeripheralTree.getIPsColorsAndIcons(PeripheralTree.java:269) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.peripheralpanel.PeripheralTree.getIPsColorsAndIcons(PeripheralTree.java:283) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.pinoutconfig.guiV5.PeripheralsSelectionPanel.getIPsColorsAndIcons(PeripheralsSelectionPanel.java:443) ~[?:?]
+	at com.st.microxplorer.plugins.pinoutconfig.guiV5.PeripheralsSelectionPanel.propertyChange(PeripheralsSelectionPanel.java:757) ~[?:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at com.st.microxplorer.mxsystem.MxSystem.propertyChange(MxSystem.java:474) ~[STM32CubeMX.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at com.st.microxplorer.mcu.Mcu.propertyChange(Mcu.java:1734) ~[STM32CubeMX.jar:?]
+	at java.beans.PropertyChangeSupport.fire(PropertyChangeSupport.java:343) ~[?:?]
+	at java.beans.PropertyChangeSupport.firePropertyChange(PropertyChangeSupport.java:335) ~[?:?]
+	at com.st.microxplorer.util.MXPropertyChangeSupport.refreshing(MXPropertyChangeSupport.java:72) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mcu.Mcu.refreshingMcu(Mcu.java:6079) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.mcu.RCCService.refreshing(RCCService.java:346) ~[STM32CubeMX.jar:?]
+	at com.st.microxplorer.plugins.clock.gui.ActiveOutputUI.keyPressed(ActiveOutputUI.java:751) ~[?:?]
+	at java.awt.AWTEventMulticaster.keyPressed(AWTEventMulticaster.java:257) ~[?:?]
+	at java.awt.Component.processKeyEvent(Component.java:6584) ~[?:?]
+	at javax.swing.JComponent.processKeyEvent(JComponent.java:2896) ~[?:?]
+	at java.awt.Component.processEvent(Component.java:6403) ~[?:?]
+	at java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:5001) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.KeyboardFocusManager.redispatchEvent(KeyboardFocusManager.java:1952) ~[?:?]
+	at java.awt.DefaultKeyboardFocusManager.dispatchKeyEvent(DefaultKeyboardFocusManager.java:883) ~[?:?]
+	at java.awt.DefaultKeyboardFocusManager.preDispatchKeyEvent(DefaultKeyboardFocusManager.java:1150) ~[?:?]
+	at java.awt.DefaultKeyboardFocusManager.typeAheadAssertions(DefaultKeyboardFocusManager.java:1020) ~[?:?]
+	at java.awt.DefaultKeyboardFocusManager.dispatchEvent(DefaultKeyboardFocusManager.java:848) ~[?:?]
+	at java.awt.Component.dispatchEventImpl(Component.java:4882) ~[?:?]
+	at java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.awt.Component.dispatchEvent(Component.java:4833) ~[?:?]
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:97) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.security.AccessController.doPrivileged(AccessController.java:399) ~[?:?]
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:86) ~[?:?]
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:744) ~[?:?]
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) ~[?:?]
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) ~[?:?]
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:90) ~[?:?]
+2025-09-04 10:03:33,313 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:03:33,371 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:03:34,330 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 797963136 Bytes (1073741824)
+2025-09-04 10:03:34,364 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 812116864 Bytes (1073741824)
+2025-09-04 10:03:34,651 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 805051680 Bytes (1073741824)
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:03:34,735 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:03:34,735 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:03:34,744 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:03:34,744 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:03:34,744 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:03:34,744 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:03:34,745 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:03:34,745 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:03:34,746 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:03:34,803 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:03:34,884 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:03:34,898 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:03:34,973 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:03:35,134 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:03:35,204 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:03:35,206 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:03:35,267 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:03:35,284 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:03:35,363 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:03:35,367 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:03:35,416 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:03:35,434 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:03:35,528 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:03:35,531 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:03:35,574 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:03:35,590 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:03:35,675 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:03:35,695 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:03:35,696 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:03:35,710 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:03:35,773 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:03:35,784 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:03:35,895 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:03:36,153 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 103mS.
+2025-09-04 10:03:36,155 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:03:36,223 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:03:36,893 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 738mS.
+2025-09-04 10:03:36,894 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:03:36,894 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:04:49,810 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:04:49,864 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:04:50,534 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 819341120 Bytes (1073741824)
+2025-09-04 10:04:50,571 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 832972608 Bytes (1073741824)
+2025-09-04 10:04:50,830 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 802122736 Bytes (1073741824)
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:04:50,913 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:04:50,914 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:04:50,922 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:04:50,922 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:04:50,922 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:04:50,922 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:04:50,922 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:04:50,922 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:04:50,922 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:04:50,922 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:04:50,923 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:04:50,924 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:04:50,925 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:04:50,981 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:04:51,051 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:04:51,066 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:04:51,146 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:04:51,303 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:04:51,376 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:04:51,378 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:04:51,438 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:04:51,455 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:04:51,533 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:04:51,537 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:04:51,580 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:04:51,596 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:04:51,685 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:04:51,688 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:04:51,732 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:04:51,746 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:04:51,830 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:04:51,847 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:04:51,848 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:04:51,862 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:04:51,922 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:04:51,933 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:04:52,041 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:04:52,291 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 98mS.
+2025-09-04 10:04:52,293 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:04:52,358 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:04:53,028 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 735mS.
+2025-09-04 10:04:53,029 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:04:53,030 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:07:02,452 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 802745160 Bytes (1073741824)
+2025-09-04 10:07:02,502 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 794277760 Bytes (1073741824)
+2025-09-04 10:07:02,769 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 821018496 Bytes (1073741824)
+2025-09-04 10:07:02,848 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:07:02,848 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:07:02,848 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:07:02,848 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:07:02,849 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:07:02,849 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:07:02,849 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:07:02,849 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:07:02,849 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:07:02,858 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:07:02,858 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:07:02,858 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:02,858 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:07:02,858 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:02,858 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:02,858 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:02,858 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:02,858 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:02,859 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:02,859 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:02,859 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:02,859 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:02,859 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:02,859 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:07:02,860 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:07:02,861 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:02,861 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:02,861 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:02,862 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:02,916 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:07:02,989 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:07:03,004 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:07:03,096 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:07:03,234 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:07:03,305 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:07:03,307 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:07:03,351 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:07:03,369 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:07:03,446 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:07:03,449 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:07:03,496 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:07:03,512 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:07:03,598 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:07:03,601 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:07:03,644 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:07:03,658 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:07:03,742 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:07:03,760 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:07:03,761 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:07:03,773 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:07:03,833 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:07:03,845 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:07:03,950 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:07:04,204 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 99mS.
+2025-09-04 10:07:04,206 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:07:04,270 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:07:04,962 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 756mS.
+2025-09-04 10:07:04,962 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:07:04,963 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:07:41,653 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 787013784 Bytes (1073741824)
+2025-09-04 10:07:41,687 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 800645272 Bytes (1073741824)
+2025-09-04 10:07:41,960 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 825288856 Bytes (1073741824)
+2025-09-04 10:07:42,047 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:07:42,048 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:07:42,049 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:07:42,059 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:07:42,059 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:42,059 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:42,059 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:42,060 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:42,060 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:42,060 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:42,060 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:42,060 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:07:42,060 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:42,061 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:42,062 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:42,062 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:07:42,063 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:42,064 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:07:42,116 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:07:42,195 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:07:42,209 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:07:42,290 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:07:42,448 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:07:42,522 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:07:42,524 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:07:42,584 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:07:42,603 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:07:42,685 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:07:42,689 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:07:42,736 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:07:42,752 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:07:42,845 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:07:42,864 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:07:42,969 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:07:42,984 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:07:43,066 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:07:43,084 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:07:43,085 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:07:43,097 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:07:43,156 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:07:43,168 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:07:43,271 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:07:43,530 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 97mS.
+2025-09-04 10:07:43,532 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:07:43,597 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:07:44,195 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 663mS.
+2025-09-04 10:07:44,196 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:07:44,197 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:09:01,793 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 821203112 Bytes (1073741824)
+2025-09-04 10:09:01,830 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 835356840 Bytes (1073741824)
+2025-09-04 10:09:02,120 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 861571240 Bytes (1073741824)
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:09:02,196 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:09:02,197 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:09:02,206 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:09:02,207 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:09:02,208 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:09:02,257 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:09:02,326 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:09:02,339 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:09:02,407 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:09:02,547 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:09:02,613 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:09:02,616 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:09:02,661 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:09:02,690 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:09:02,762 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:09:02,766 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:09:02,808 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:09:02,824 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:09:02,911 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:09:02,913 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:09:02,955 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:09:02,972 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:09:03,055 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:09:03,074 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:09:03,074 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:09:03,088 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:09:03,149 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:09:03,161 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:09:03,275 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:09:03,535 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 102mS.
+2025-09-04 10:09:03,536 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:09:03,604 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:09:04,262 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 726mS.
+2025-09-04 10:09:04,263 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 1mS.
+2025-09-04 10:09:04,265 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:11:11,114 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 832157112 Bytes (1073741824)
+2025-09-04 10:11:11,151 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 791356344 Bytes (1073741824)
+2025-09-04 10:11:11,429 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 815995832 Bytes (1073741824)
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:11:11,511 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:11:11,511 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:11:11,522 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:11:11,522 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:11:11,522 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:11:11,522 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:11:11,522 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:11:11,522 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:11:11,523 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:11:11,524 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:11:11,525 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:11:11,580 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:11:11,653 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:11:11,668 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:11:11,741 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:11:11,901 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:11:11,976 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:11:11,978 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:11:12,025 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:11:12,058 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:11:12,134 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:11:12,138 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:11:12,190 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:11:12,208 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:11:12,299 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:11:12,302 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:11:12,344 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:11:12,358 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:11:12,442 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:11:12,461 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:11:12,461 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:11:12,474 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:11:12,532 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:11:12,544 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:11:12,644 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:11:12,884 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 95mS.
+2025-09-04 10:11:12,886 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:11:12,959 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:11:13,662 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 776mS.
+2025-09-04 10:11:13,662 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:11:13,664 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:34:47,587 [WARN] IP:2191 - GPIO_Label not found: check if there is a RefParameter without a condition.
+2025-09-04 10:34:47,599 [WARN] IP:2191 - GPIO_Label not found: check if there is a RefParameter without a condition.
+2025-09-04 10:40:07,163 [WARN] IP:2191 - GPIO_Label not found: check if there is a RefParameter without a condition.
+2025-09-04 10:40:19,671 [WARN] IP:2191 - GPIO_Label not found: check if there is a RefParameter without a condition.
+2025-09-04 10:40:50,278 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 821788736 Bytes (1073741824)
+2025-09-04 10:40:50,321 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 835638296 Bytes (1073741824)
+2025-09-04 10:40:50,598 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 863209536 Bytes (1073741824)
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:40:50,674 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:40:50,674 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:40:50,682 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:40:50,683 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:40:50,684 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:40:50,735 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:40:50,811 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:40:50,823 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:40:50,906 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:40:51,035 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:40:51,103 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:40:51,105 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:40:51,148 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:40:51,166 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:40:51,314 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:40:51,317 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:40:51,381 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:40:51,398 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:40:51,500 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:40:51,503 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:40:51,547 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:40:51,564 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:40:51,655 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:40:51,675 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:40:51,676 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:40:51,689 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:40:51,966 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:40:51,978 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:40:52,086 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:40:52,324 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 98mS.
+2025-09-04 10:40:52,325 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:40:52,386 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:40:53,104 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 779mS.
+2025-09-04 10:40:53,105 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:40:53,106 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:41:02,480 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:41:02,559 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:41:07,287 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:41:07,361 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 10:41:30,211 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 836301448 Bytes (1073741824)
+2025-09-04 10:41:30,252 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 850457224 Bytes (1073741824)
+2025-09-04 10:41:30,526 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 821764232 Bytes (1073741824)
+2025-09-04 10:41:30,603 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-09-04 10:41:30,603 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-09-04 10:41:30,603 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-09-04 10:41:30,603 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-09-04 10:41:30,603 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-09-04 10:41:30,603 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-09-04 10:41:30,604 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-09-04 10:41:30,604 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-09-04 10:41:30,605 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:41:30,614 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream5
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:41:30,614 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:41:30,614 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:41:30,614 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : Instancevalue: DMA1_Stream6
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Initvalue: null
+2025-09-04 10:41:30,615 [INFO] Argument:327 - 	 sub Args: 
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:41:30,615 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-09-04 10:41:30,615 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : Statevalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : Statevalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-09-04 10:41:30,616 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-09-04 10:41:30,672 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp_save
+2025-09-04 10:41:30,744 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\license.tmp
+2025-09-04 10:41:30,759 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp_save
+2025-09-04 10:41:30,832 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\gpio.tmp
+2025-09-04 10:41:30,994 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp_save
+2025-09-04 10:41:31,064 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma.tmp
+2025-09-04 10:41:31,066 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp_save
+2025-09-04 10:41:31,112 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\dma_GV.tmp
+2025-09-04 10:41:31,129 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c_save
+2025-09-04 10:41:31,206 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_it.c
+2025-09-04 10:41:31,210 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h_save
+2025-09-04 10:41:31,262 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_it.h
+2025-09-04 10:41:31,278 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c_save
+2025-09-04 10:41:31,369 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\stm32f4xx_hal_msp.c
+2025-09-04 10:41:31,371 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp_save
+2025-09-04 10:41:31,415 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\MXTmpFiles\system.tmp
+2025-09-04 10:41:31,449 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-09-04 10:41:31,533 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\stm32f4xx_hal_conf.h
+2025-09-04 10:41:31,555 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-09-04 10:41:31,555 [WARN] CodeGenerator:4002 - IP not found : null
+2025-09-04 10:41:31,570 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h_save
+2025-09-04 10:41:31,640 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Inc\main.h
+2025-09-04 10:41:31,652 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Only_RTCM\Core\Src\main.c_save
+2025-09-04 10:41:31,761 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Only_RTCM\Core\Src\main.c
+2025-09-04 10:41:32,033 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 106mS.
+2025-09-04 10:41:32,035 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-09-04 10:41:32,107 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-09-04 10:41:32,757 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 722mS.
+2025-09-04 10:41:32,757 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 10:41:32,758 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-09-04 15:27:36,137 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,596x279,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIO_AF not found: check if there is a RefParameter without a condition.
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIO_PuPd not found: check if there is a RefParameter without a condition.
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIO_PuPd not found: check if there is a RefParameter without a condition.
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIOx not found: check if there is a RefParameter without a condition.
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIOx not found: check if there is a RefParameter without a condition.
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIO_ModeDefaultEXTI not found: check if there is a RefParameter without a condition.
+2025-09-04 15:34:43,906 [WARN] IP:2191 - GPIO_Pin not found: check if there is a RefParameter without a condition.

@@ -1,0 +1,38 @@
+2025-10-16 11:31:02,652 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 843252408 Bytes (1073741824)
+2025-10-16 11:31:03,550 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 859967416 Bytes (1073741824)
+2025-10-16 11:31:06,769 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 934944912 Bytes (1073741824)
+2025-10-16 11:31:11,081 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-10-16 11:31:11,081 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-10-16 11:31:11,081 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-10-16 11:31:11,081 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-10-16 11:31:11,081 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: TIM1_8
+2025-10-16 11:31:11,081 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-10-16 11:31:11,083 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-10-16 11:31:11,083 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-10-16 11:31:11,120 [INFO] CodeGenerator:807 - code generatio: config db path: C:/Users/Administrator/.stm32cubemx/databases/DB.6.0.111/db/
+2025-10-16 11:31:12,283 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\MXTmpFiles\license.tmp_save
+2025-10-16 11:31:12,911 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\MXTmpFiles\license.tmp
+2025-10-16 11:31:13,265 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\MXTmpFiles\gpio.tmp_save
+2025-10-16 11:31:14,068 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\MXTmpFiles\gpio.tmp
+2025-10-16 11:31:14,430 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\Core\Src\stm32f4xx_it.c_save
+2025-10-16 11:31:14,722 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\Core\Src\stm32f4xx_it.c
+2025-10-16 11:31:14,750 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\Core\Inc\stm32f4xx_it.h_save
+2025-10-16 11:31:14,853 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\Core\Inc\stm32f4xx_it.h
+2025-10-16 11:31:14,898 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\Core\Src\stm32f4xx_hal_msp.c_save
+2025-10-16 11:31:15,063 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\Core\Src\stm32f4xx_hal_msp.c
+2025-10-16 11:31:15,090 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\MXTmpFiles\system.tmp_save
+2025-10-16 11:31:15,151 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\MXTmpFiles\system.tmp
+2025-10-16 11:31:15,185 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-10-16 11:31:15,320 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32\Test_Connect\Core\Inc\stm32f4xx_hal_conf.h
+2025-10-16 11:31:15,348 [WARN] IPConfigManager:3554 - IP not found : TIM
+2025-10-16 11:31:15,350 [WARN] CodeGenerator:4002 - IP not found : null
+2025-10-16 11:31:15,383 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\Core\Inc\main.h_save
+2025-10-16 11:31:15,495 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\Core\Inc\main.h
+2025-10-16 11:31:15,535 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32\Test_Connect\Core\Src\main.c_save
+2025-10-16 11:31:15,703 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32\Test_Connect\Core\Src\main.c
+2025-10-16 11:31:16,471 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 524mS.
+2025-10-16 11:31:16,477 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-10-16 11:31:16,575 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-10-16 11:31:19,041 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 2563mS.
+2025-10-16 11:31:19,042 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-10-16 11:31:19,045 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.

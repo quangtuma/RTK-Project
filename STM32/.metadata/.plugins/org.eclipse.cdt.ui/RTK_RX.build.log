@@ -1,0 +1,10 @@
+10:29:30 **** Incremental Build of configuration Debug for project RTK_RX ****
+make -j6 all 
+arm-none-eabi-size  RTK_RX.elf 
+   text	   data	    bss	    dec	    hex	filename
+  12516	     12	   1732	  14260	   37b4	RTK_RX.elf
+Finished building: default.size.stdout
+ 
+
+10:29:31 Build Finished. 0 errors, 0 warnings. (took 426ms)
+

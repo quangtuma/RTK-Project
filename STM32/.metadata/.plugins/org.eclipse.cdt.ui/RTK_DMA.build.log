@@ -1,0 +1,10 @@
+11:31:32 **** Incremental Build of configuration Debug for project RTK_DMA ****
+make -j6 all 
+arm-none-eabi-size  RTK_DMA.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23436	     16	   3168	  26620	   67fc	RTK_DMA.elf
+Finished building: default.size.stdout
+ 
+
+11:31:32 Build Finished. 0 errors, 0 warnings. (took 426ms)
+

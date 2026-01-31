@@ -1,0 +1,27 @@
+14:28:06 **** Incremental Build of configuration Debug for project RTK_TX ****
+make -j6 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:122:41: warning: pointer targets in passing argument 1 of 'nrf24l01p_tx_transmit' differ in signedness [-Wpointer-sign]
+  122 |                   nrf24l01p_tx_transmit(tx_data);
+      |                                         ^~~~~~~
+      |                                         |
+      |                                         char *
+In file included from ../Core/Src/main.c:27:
+../Core/Inc/nrf24l01p.h:62:37: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'char *'
+   62 | void nrf24l01p_tx_transmit(uint8_t* tx_payload);
+      |                            ~~~~~~~~~^~~~~~~~~~
+arm-none-eabi-gcc -o "RTK_TX.elf" @"objects.list"   -mcpu=cortex-m4 -T"G:\WORKING\STM32\RTK_TX\STM32F411CEUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="RTK_TX.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: RTK_TX.elf
+ 
+arm-none-eabi-size  RTK_TX.elf 
+arm-none-eabi-objdump -h -S RTK_TX.elf  > "RTK_TX.list"
+   text	   data	    bss	    dec	    hex	filename
+  13592	     16	   1736	  15344	   3bf0	RTK_TX.elf
+Finished building: default.size.stdout
+ 
+Finished building: RTK_TX.list
+ 
+
+14:28:07 Build Finished. 0 errors, 1 warnings. (took 895ms)
+

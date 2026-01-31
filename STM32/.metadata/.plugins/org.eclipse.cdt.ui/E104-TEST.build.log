@@ -1,0 +1,10 @@
+11:31:24 **** Incremental Build of configuration Debug for project E104-TEST ****
+make -j6 all 
+arm-none-eabi-size  E104-TEST.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14272	     12	   2148	  16432	   4030	E104-TEST.elf
+Finished building: default.size.stdout
+ 
+
+11:31:31 Build Finished. 0 errors, 0 warnings. (took 6s.42ms)
+

@@ -1,0 +1,7 @@
+2025-08-28 16:40:36,594 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2025-08-28 16:40:40,862 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 5277mS.
+2025-08-28 16:40:40,863 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 1mS.
+2025-08-28 16:40:40,864 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-08-28 16:40:41,824 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2025-08-28 16:40:41,826 [INFO] ApiDb:448 - Save user favorites file C:\Users\Administrator/.stm32cubeide/favorites.mcus.txt: 1 item(s)
+2025-08-28 16:40:41,827 [INFO] ApiDb:452 - User favorites MCUs=[STM32F411CEU6]

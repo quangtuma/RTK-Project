@@ -1,0 +1,10 @@
+14:38:27 **** Incremental Build of configuration Debug for project NRF_RX ****
+make -j6 all 
+arm-none-eabi-size  NRF_RX.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10768	     12	   1668	  12448	   30a0	NRF_RX.elf
+Finished building: default.size.stdout
+ 
+
+14:38:27 Build Finished. 0 errors, 0 warnings. (took 200ms)
+

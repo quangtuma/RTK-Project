@@ -1,0 +1,181 @@
+2025-10-08 15:59:54,828 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 850168232 Bytes (1073741824)
+2025-10-08 15:59:55,948 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 868566800 Bytes (1073741824)
+2025-10-08 16:00:00,668 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 733890512 Bytes (1073741824)
+2025-10-08 16:00:00,826 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-10-08 16:00:00,826 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-10-08 16:00:00,826 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-10-08 16:00:00,826 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: DMA
+2025-10-08 16:00:00,826 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-10-08 16:00:00,827 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-10-08 16:00:00,827 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-10-08 16:00:00,827 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.12.1.202409122256\\db\
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-10-08 16:00:00,837 [INFO] Argument:327 - 	 sub Args: 
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : Instancevalue: DMA2_Stream2
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : Instancevalue: DMA2_Stream2
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : Initvalue: null
+2025-10-08 16:00:00,837 [INFO] Argument:327 - 	 sub Args: 
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : Directionvalue: DMA_PERIPH_TO_MEMORY
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-10-08 16:00:00,837 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-10-08 16:00:00,837 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : Statevalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : Statevalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : hdmavalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:327 - 	 sub Args: 
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : Instancevalue: DMA2_Stream7
+2025-10-08 16:00:00,838 [INFO] Argument:335 - Argument : Instancevalue: DMA2_Stream7
+2025-10-08 16:00:00,838 [INFO] Argument:325 - Argument : Initvalue: null
+2025-10-08 16:00:00,838 [INFO] Argument:327 - 	 sub Args: 
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Channelvalue: DMA_CHANNEL_4
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Directionvalue: DMA_MEMORY_TO_PERIPH
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : PeriphIncvalue: DMA_PINC_DISABLE
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : MemIncvalue: DMA_MINC_ENABLE
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : PeriphDataAlignmentvalue: DMA_PDATAALIGN_BYTE
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : MemDataAlignmentvalue: DMA_MDATAALIGN_BYTE
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Modevalue: DMA_NORMAL
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Modevalue: DMA_NORMAL
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Priorityvalue: DMA_PRIORITY_LOW
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : FIFOModevalue: DMA_FIFOMODE_DISABLE
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : FIFOThresholdvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : FIFOThresholdvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : MemBurstvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : MemBurstvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : PeriphBurstvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : PeriphBurstvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Lockvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Lockvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Statevalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Statevalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : Parentvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : Parentvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : XferCpltCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : XferCpltCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : XferHalfCpltCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : XferHalfCpltCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : XferM1CpltCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : XferM1CpltCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : XferErrorCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : XferErrorCallbackvalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:325 - Argument : ErrorCodevalue: null
+2025-10-08 16:00:00,839 [INFO] Argument:335 - Argument : ErrorCodevalue: null
+2025-10-08 16:00:00,973 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\license.tmp_save
+2025-10-08 16:00:01,060 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\license.tmp
+2025-10-08 16:00:01,111 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\gpio.tmp_save
+2025-10-08 16:00:01,209 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\gpio.tmp
+2025-10-08 16:00:01,424 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\dma.tmp_save
+2025-10-08 16:00:01,516 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\dma.tmp
+2025-10-08 16:00:01,535 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\dma_GV.tmp_save
+2025-10-08 16:00:01,586 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\dma_GV.tmp
+2025-10-08 16:00:01,613 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_it.c_save
+2025-10-08 16:00:01,818 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_it.c
+2025-10-08 16:00:01,847 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_it.h_save
+2025-10-08 16:00:01,938 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_it.h
+2025-10-08 16:00:01,971 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_hal_msp.c_save
+2025-10-08 16:00:02,104 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_hal_msp.c
+2025-10-08 16:00:02,116 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\system.tmp_save
+2025-10-08 16:00:02,250 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\system.tmp
+2025-10-08 16:00:02,402 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-10-08 16:00:02,555 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_hal_conf.h
+2025-10-08 16:00:02,639 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\main.h_save
+2025-10-08 16:00:02,756 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\main.h
+2025-10-08 16:00:02,787 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\main.c_save
+2025-10-08 16:00:02,905 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\main.c
+2025-10-08 16:00:03,420 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 234mS.
+2025-10-08 16:00:03,422 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-10-08 16:00:03,579 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-10-08 16:00:05,069 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 1646mS.
+2025-10-08 16:00:05,069 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-10-08 16:00:05,071 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 1mS.
+2025-10-08 16:28:38,075 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:29:03,420 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:29:11,396 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:29:56,375 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:29:59,052 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:30:01,399 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:30:03,569 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:30:16,381 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART1]
+2025-10-08 16:30:30,662 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART1]
+2025-10-08 16:31:56,932 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART1]
+2025-10-08 16:33:11,546 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART1]
+2025-10-08 16:33:15,698 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART1]
+2025-10-08 16:33:15,717 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:35:18,931 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-10-08 16:35:21,962 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,2,27,519x683,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-10-08 16:35:30,658 [INFO] Gpio:277 - dependency for GPIO [SPI2, USART2]
+2025-10-08 16:35:43,163 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 750757272 Bytes (1073741824)
+2025-10-08 16:35:45,188 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 722851304 Bytes (1073741824)
+2025-10-08 16:35:45,684 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 780522984 Bytes (1073741824)
+2025-10-08 16:35:45,821 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SPI
+2025-10-08 16:35:45,821 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: NVIC
+2025-10-08 16:35:45,821 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: USART
+2025-10-08 16:35:45,821 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: SYS
+2025-10-08 16:35:45,821 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: GPIO
+2025-10-08 16:35:45,821 [INFO] BlockDiagram:2766 - set Specific Code input for plugin: RCC
+2025-10-08 16:35:45,822 [INFO] CodeGenerator:807 - code generatio: config db path: C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.12.1.202409122256\\db\
+2025-10-08 16:35:45,893 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\license.tmp_save
+2025-10-08 16:35:45,988 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\license.tmp
+2025-10-08 16:35:46,004 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\gpio.tmp_save
+2025-10-08 16:35:46,098 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\gpio.tmp
+2025-10-08 16:35:46,179 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_it.c_save
+2025-10-08 16:35:46,357 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_it.c
+2025-10-08 16:35:46,362 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_it.h_save
+2025-10-08 16:35:46,431 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_it.h
+2025-10-08 16:35:46,453 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_hal_msp.c_save
+2025-10-08 16:35:46,569 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\stm32f4xx_hal_msp.c
+2025-10-08 16:35:46,572 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\system.tmp_save
+2025-10-08 16:35:46,625 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\MXTmpFiles\system.tmp
+2025-10-08 16:35:46,645 [INFO] CodeEngine:311 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_hal_conf.h_save
+2025-10-08 16:35:46,737 [INFO] CodeEngine:335 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\stm32f4xx_hal_conf.h
+2025-10-08 16:35:46,789 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\main.h_save
+2025-10-08 16:35:46,901 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Inc\main.h
+2025-10-08 16:35:46,917 [INFO] CodeEngine:255 - oldGeneratedFile, G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\main.c_save
+2025-10-08 16:35:47,030 [INFO] CodeEngine:279 - Generated code: G:\WORKING\STM32-V2\Tranceivers_NRF\Core\Src\main.c
+2025-10-08 16:35:47,467 [INFO] ProjectBuilder:3249 - Time for Copy HAL[1] : 259mS.
+2025-10-08 16:35:47,469 [INFO] ProjectBuilder:4828 - Project Generator version: 4.5.0-B34
+2025-10-08 16:35:47,619 [INFO] ConfigFileManager:1531 - The Die is : DIE431
+2025-10-08 16:35:48,299 [INFO] ProjectBuilder:5097 - Time for Generating toolchain IDE Files: 830mS.
+2025-10-08 16:35:48,299 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.
+2025-10-08 16:35:48,300 [INFO] ProjectBuilder:3107 - Time for Copy CMSIS : 0mS.

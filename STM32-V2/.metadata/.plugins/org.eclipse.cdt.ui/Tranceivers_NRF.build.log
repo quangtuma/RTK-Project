@@ -1,0 +1,10 @@
+15:32:34 **** Incremental Build of configuration Debug for project Tranceivers_NRF ****
+make -j6 all 
+arm-none-eabi-size  Tranceivers_NRF.elf 
+   text	   data	    bss	    dec	    hex	filename
+  19408	     24	   8080	  27512	   6b78	Tranceivers_NRF.elf
+Finished building: default.size.stdout
+ 
+
+15:32:34 Build Finished. 0 errors, 0 warnings. (took 199ms)
+

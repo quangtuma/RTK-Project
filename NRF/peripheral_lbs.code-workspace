@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "peripheral_lbs"
+		},
+		{
+			"name": "gatt_read_write",
+			"path": "gatt_read_write"
+		},
+		{
+			"name": "l4_e2_sol",
+			"path": "bt-fund/v2.8.x-v2.7.0/l4/l4_e2_sol"
+		},
+		{
+			"name": "l4_e3_sol",
+			"path": "bt-fund/v2.8.x-v2.7.0/l4/l4_e3_sol"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"dk_buttons_and_leds.h": "c"
+		},
+		"nrf-connect.applications": []
+	}
+}
