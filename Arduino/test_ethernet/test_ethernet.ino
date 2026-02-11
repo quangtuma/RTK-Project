@@ -1,16 +1,16 @@
 #include <SPI.h>
+#include <string.h>
+
 
 #define ETH_SPI_MOSI PA7
 #define ETH_SPI_MISO PA6
 #define ETH_SPI_SCK PA5
-#define W5500_CS PA4 // Thay bằng chân CS của bạn
+#define W5500_CS PA4
+
+HardwareSerial SerialLog(PA10, PA9);
 
 uint8_t readW5500Version() {
   digitalWrite(W5500_CS, LOW);
-
-  SPI.setMOSI(ETH_SPI_MOSI);
-  SPI.setMISO(ETH_SPI_MISO);
-  SPI.setSCLK(ETH_SPI_SCK);
   // Khung truyền W5500: [Address High] [Address Low] [Control Byte] [Data]
   SPI.transfer(0x00);      // Address High (0x00)
   SPI.transfer(0x39);      // Address Low (0x39 - VERSIONR)
@@ -23,23 +23,31 @@ uint8_t readW5500Version() {
 }
 
 void setup() {
-  Serial.begin(115200);
+  SerialLog.begin(115200);
   pinMode(W5500_CS, OUTPUT);
   digitalWrite(W5500_CS, HIGH);
+
+  SPI.setMOSI(ETH_SPI_MOSI);
+  SPI.setMISO(ETH_SPI_MISO);
+  SPI.setSCLK(ETH_SPI_SCK);
+
   SPI.begin();
   
   // Hạ tốc độ SPI xuống 4MHz để kiểm tra độ ổn định bit ban đầu
-  SPI.beginTransaction(SPISettings(8000000, MSBFIRST, SPI_MODE0));
+  SPI.beginTransaction(SPISettings(4000000, MSBFIRST, SPI_MODE0));
 
   uint8_t ver = readW5500Version();
-  Serial.print("Chip Version: 0x");
-  Serial.println(ver, HEX);
+  SerialLog.print("Chip Version: 0x");
+  SerialLog.println(ver, HEX);
 
   if (ver == 0x04) {
-    Serial.println("KẾT NỐI SPI THÀNH CÔNG (Bit-perfect)");
+    SerialLog.println("KẾT NỐI SPI THÀNH CÔNG (Bit-perfect)");
   } else {
-    Serial.println("LỖI KẾT NỐI: Kiểm tra lại dây dẫn hoặc nguồn");
+    SerialLog.println("LỖI KẾT NỐI: Kiểm tra lại dây dẫn hoặc nguồn");
   }
 }
 
-void loop() {}
+void loop() {
+
+
+}

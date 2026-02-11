@@ -5,14 +5,23 @@
 #include <nRF24L01.h>
 #include <string.h>
 
-#define BASE_
-// ipx board
-#define LED_BUILTIN PA1
-#define RF_CE   PA12
-#define RF_CSN  PA11
+#define BASE
+
+// sma board
+#define LED_BUILTIN PC13
+#define RF_CE   PB2
+#define RF_CSN  PB10
 #define RF_SPI_MOSI PB15
 #define RF_SPI_MISO PB14
-#define RF_SPI_SCK PB10
+#define RF_SPI_SCK PB13
+
+// ipx board
+// #define LED_BUILTIN PC13
+// #define RF_CE   PA12
+// #define RF_CSN  PA11
+// #define RF_SPI_MOSI PB15
+// #define RF_SPI_MISO PB14
+// #define RF_SPI_SCK PB10
 
 // pcb board
 // #define LED_BUILTIN PC13

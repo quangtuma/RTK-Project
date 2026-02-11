@@ -14,18 +14,13 @@
 // macro 
 #define DEBUG_
 
-// pin STM32F411
+/// pin STM32F411
 // #define LED_BUILTIN PC13
-
-#define RF_CE   PB2
-#define RF_CSN  PB10
-#define RF_SPI_MOSI PB15
-#define RF_SPI_MISO PB14
-#define RF_SPI_SCK PB13
-
-// #define ETH_SPI_MOSI PA7
-// #define ETH_SPI_MISO PA6
-// #define ETH_SPI_SCK PA5
+// #define RF_CE   PB2
+// #define RF_CSN  PB10
+// #define RF_SPI_MOSI PB15
+// #define RF_SPI_MISO PB14
+// #define RF_SPI_SCK PB13
 
 // ipx board
 #define LED_BUILTIN PA1
@@ -42,8 +37,11 @@
 // rf 
 #define RF_TYPE_RTCM 0xA1
 #define RF_TYPE_ROVER 0xB1
+#define RF_TYPE_PRESS 0xB2
 #define RTCM_IDLE_GAP_MS 50
 #define RF_RTCM_CHUNK_DATA_SIZE 26
+#define RF_RESPONSE_PRESS "OK"
+
 const uint64_t ADDR_BASE_TO_ALL = 0xAABBCCDD11LL;
 const uint64_t ADDR_ROVER_TO_BASE[] = {
   0xAABBCCDD21LL,
@@ -75,7 +73,6 @@ struct RF_Rover_Report {
 #define UART_RX_BUFFER_SIZE 1024
 
 // rtk config cmd
-const char RTK_RESPONSE_OK[] = "OK";
 const char STATUS_OF_THE_SURVEY_IN_CMD[] = "$PQTMCFGSVIN,W,2,0,0,-1901933.710,5827121.980,1757093.330*11";
 const char SAVE_CMD[] = "$PQTMSAVEPAR*5A";
 

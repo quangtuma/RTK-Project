@@ -3,11 +3,9 @@
 #include "uart_dma.h"
 
 #define ROVER_ID 1 
-#define TX_STORAGE_SIZE 2048  // Tăng lên 2KB để chứa được nhiều gói RTCM
+#define TX_STORAGE_SIZE 2048 
 
-uint8_t test_dma_tx_str[] = { 0x00, 0x01, 0x02, 0x0D, 0x0C, 0x0D, 0x00, 0x01, 0x02, 0x0D, 0x0C, 0x0D, 0x00, 0x01, 0x02, 0x0D, 0x0C, 0x0D };
-
-RF_Rover_Report current_report = { 0xB1, 1, ROVER_ID, 0, 0, 0, 100, 0 };
+RF_Rover_Report current_report = { RF_TYPE_ROVER, 1, ROVER_ID, 0, 0, 0, 100, 0 };
 
 HardwareSerial SerialLog(PA10, PA9);
 
@@ -23,6 +21,8 @@ extern UART_HandleTypeDef* huart2;
 static uint8_t tx_storage[TX_STORAGE_SIZE];
 static uint16_t head = 0, tail = 0;
 static uint8_t dma_active_buffer[2048]; // Buffer riêng cho DMA đang truyền
+
+volatile uint16_t rx_message_count_in_s = 0;
 
 void setup() {
   // put your setup code here, to run once:
@@ -47,6 +47,7 @@ void loop() {
   //   }
   //   last_rf_rx_ms = millis();
   // }
+  check_cmd();
 
   process_rf_receive();
 
@@ -54,20 +55,30 @@ void loop() {
 
   UART_DMA_Process_TX();
 
-  if (millis() - last_report_ms >= 1000 && millis() - last_rf_rx_ms > 150) { 
+  if (millis() - last_report_ms >= 1000 && millis() - last_rf_rx_ms > 100) { 
     last_report_ms = millis();
-    send_rover_report();
+    send_rover_report((uint8_t)RF_TYPE_ROVER);
+#ifdef DEBUG_
+    SerialLog.print("rtcm-packet-count=");
+    SerialLog.println(rx_message_count_in_s);
+    rx_message_count_in_s = 0;
+#endif
   }
 }
 
 void RF_Init() {
+
+  RF_SPI.begin(); 
+
   if (!radio.begin(&RF_SPI))
   {
     SerialLog.println("RF start fail..");
   }
-  radio.setDataRate(RF24_250KBPS); // RF24_250KBPS, RF24_1MBPS, RF24_2MBPS
-  radio.setPALevel(RF24_PA_MIN);
+  radio.setDataRate(RF24_2MBPS); // RF24_250KBPS, RF24_1MBPS, RF24_2MBPS
+  radio.setPALevel(RF24_PA_HIGH);
   radio.setChannel(RF_CHANNEL);
+  radio.setAutoAck(false);            // Chế độ Broadcast
+  // radio.setRetries(0, 0);   
 
   radio.openReadingPipe(1, ADDR_BASE_TO_ALL);
   radio.openWritingPipe(ADDR_ROVER_TO_BASE[ROVER_ID - 1]);
@@ -98,11 +109,13 @@ void process_rf_receive()
 
     // 1. Nếu có dữ liệu đến (RX_DR)
     if (rx_ready) {
-      while (radio.available()) {
+      uint8_t limit = 0;
+      while (radio.available() && limit < 5) {
         RF_RTCM_Chunk pkt;
         radio.read(&pkt, sizeof(pkt));
         if (pkt.type == RF_TYPE_RTCM) {
           handle_rtcm(pkt);
+          limit++;
         }
       }
     }
@@ -116,6 +129,21 @@ void process_rf_receive()
     // 3. Nếu gửi thành công (TX_DS)
     if (tx_ok) {
         // Có thể dùng để báo hiệu đã gửi xong batch RTCM
+    }
+  }
+}
+
+void check_cmd()
+{
+  if (SerialLog.available()) {
+    char buf[10];
+    int len = SerialLog.readBytesUntil('\n', buf, sizeof(buf) - 1);
+    buf[len] = '\0';
+
+    if (len > 0 && buf[len - 1] == '\r') buf[len - 1] = '\0';
+
+    if (strcmp(buf, RF_RESPONSE_PRESS) == 0) {
+        send_rover_report((uint8_t)RF_TYPE_PRESS);
     }
   }
 }
@@ -142,26 +170,31 @@ void handle_rtcm(RF_RTCM_Chunk &pkt) {
   //SerialLog.write(pkt.data, 26);
 
   UART_Write_Queue(pkt.data, 26);
-
+  rx_message_count_in_s++;
   // digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN));
 
   // 3. Vẫn cập nhật last_rf_rx_ms để phục vụ logic Response Delay
   last_rf_rx_ms = millis();
 }
 
-void send_rover_report() {
+void send_rover_report(uint8_t type) {
   radio.stopListening();
 
-  bool success = radio.write(&current_report, sizeof(current_report));
+  RF_Rover_Report report;
+  report = current_report;
+  report.type = type == RF_TYPE_ROVER ? RF_TYPE_ROVER : RF_TYPE_PRESS;
+  bool success = radio.write(&report, sizeof(report));
+
 #ifdef DEBUG_
+  SerialLog.print(type, HEX);
   if (success) 
   {
-    SerialLog.println("Report OK");
+    SerialLog.println(", report ok");
   }
   else 
   {
     radio.flush_tx(); 
-    SerialLog.println("Report Fail");
+    SerialLog.println(", report fail");
   }
 #endif
 
@@ -182,7 +215,7 @@ void process_gps_data() {
   }
 
   if (received_len > 0) {
-#ifdef DEBUG_
+#ifdef DEBUG
     SerialLog.print("NMEA=");
     SerialLog.println(received_len);  // Xem có bao nhiêu byte
 #endif
@@ -217,6 +250,7 @@ void parse_gga(char *nmeastr) {
   char *p = nmeastr;
   char *token;
   float alt = 0, geoid = 0;
+  uint8_t satUsed = 0;
 
   // Sử dụng strsep để xử lý các trường trống (,,) trong NMEA
   while ((token = strsep(&p, ",")) != NULL) {
@@ -234,6 +268,8 @@ void parse_gga(char *nmeastr) {
       current_report.lon = (degrees + (minutes / 60.0)) * 1e7;
     } else if (field == 6 && strlen(token) > 0) {  // Chế độ RTK
       current_report.modeRTK = atoi(token);
+    } else if (field == 7 && strlen(token) > 0) {  // Number of satellites in use
+      satUsed = atoi(token);
     } else if (field == 9 && strlen(token) > 0) {  // Độ cao so với mặt nước biển (MSL)
       alt = atof(token); 
     } else if (field == 11 && strlen(token) > 0) { // Độ cao Geoid (Geoid Separation)
@@ -249,6 +285,8 @@ void parse_gga(char *nmeastr) {
   SerialLog.print(current_report.lat);
   SerialLog.print(", long=");
   SerialLog.print(current_report.lon);
+  SerialLog.print(", satUsed=");
+  SerialLog.print(satUsed);
   SerialLog.print(", h=");
   SerialLog.println(alt + geoid);
 #endif
